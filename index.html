@@ -694,9 +694,9 @@ function nextPhase(){if(screen!=='game')return;w.advance();last=0;renderGame(tru
 // The C++ core validates each site and owns inventory, combo and score.
 let session, charge, frenzyEnd, finishAt, hoverPoint;
 const challenges=[
-  ['婚礼急救王','一次连拔 5 颗','司仪，暂停找帽子！我有头发了！'],
+  ['婚礼急救王','一次连拔 5 个点','司仪，暂停找帽子！我有头发了！'],
   ['精准绩效奖','命中 3 次绿点或金点','这三颗毛囊单独列入年终表扬。'],
-  ['发际线铁人','一笔种下 8 颗','一组八下！医生，你练过啊！']
+  ['发际线铁人','一笔连种 8 个点','一组八下！医生，你练过啊！']
 ];
 const frenzyLines=[
   '时间慢下来了！是我婚礼的慢镜头吗？',
@@ -748,7 +748,7 @@ function updateEnergy(now){
   if($('energyText').textContent!==text)$('energyText').textContent=text;
   energy.style.transform='scaleX('+(hot?(frenzyEnd-now)/4000:charge/10)+')';
   $('arena').classList.toggle('fever',hot);
-  const tip=phase()===1?(hot?'一划最多 12 颗':'一划最多 5 颗'):(hot?'植发笔吸附增强':'普通笔可连续种植');
+  const tip=phase()===1?(hot?'一划最多 12 点':'一划最多 5 点'):(hot?'植发笔吸附增强':'普通笔可连续种植');
   if($('gestureTip').textContent!==tip)$('gestureTip').textContent=tip;
 }
 function announce(text){
@@ -1219,7 +1219,7 @@ function showResult(){clearAim();
 if(sound)playNotes(w.emotion()>=3?[523,659,784,1046,1319]:[392,330,293,220],.10,.036,'triangle');
 screen='result';cancelAnimationFrame(frame);let score=w.metric(5),m=w.emotion(),rank=score>=95?'SS':score>=85?'S':score>=75?'A':score>=60?'B':'C';if(!resultSaved){resultSaved=true;record.push({name,patient:patients[p].name,score,combo:G(6),bonus:G(16)});record=record.slice(-100);try{localStorage.setItem('hairwego_trial_v1',JSON.stringify(record))}catch(e){}}let progress=Array.from({length:5},(_,i)=>w.count(i)/w.cap(i));let achievement=G(4)===0?'一毛不拔':G(4)===G(15)&&w.metric(1)===100?'神之双手':(progress[0]+progress[3]>1.2&&progress[1]+progress[4]===0||progress[1]+progress[4]>1.2&&progress[0]+progress[3]===0)?'阴阳头大师':G(6)>=30?'毛囊机关枪':score===100?'毛囊之神':'';app.innerHTML=`<section class="card"><div class="eyebrow">SURGERY COMPLETE</div><h1>手术结束！</h1>
 <div class="round"><b>${session.earned?'★ '+challenges[p][0]:'挑战 · '+challenges[p][1]}</b>
-<span>一划最多拔 ${session.pluck} 颗</span><span>一笔最多种 ${session.brush} 颗</span>
+<span>单划最多命中 ${session.pluck} 点</span><span>单笔最多命中 ${session.brush} 点</span>
 <span>精准 ${session.precision} 次</span><span>慢动作 ${session.bursts} 次</span></div><div class="resultgrid"><div><div class="compare"><div class="portrait">${portrait({mood:2,id:'before'})}<b>BEFORE · 术前</b></div><div class="portrait">${portrait({mood:m,progress,id:'after'})}<b>AFTER · 术后</b></div></div><div class="quote" style="margin-top:12px">${['😡','😭','😕','😊','😆','🤩'][m]} ${moods[m]}：「${dialogue[p].end[m>=4?0:1]}」</div></div><div><div class="eyebrow">PATIENT SATISFACTION</div><div class="bigscore">${score}<span style="font-size:24px;letter-spacing:0"> /100</span></div><span class="rank">${rank} RANK</span>${['植发完成度 · 35%','操作准确度 · 20%','区域均匀度 · 15%','患者需求 · 20%','供发区状态 · 10%'].map((n,i)=>`<div class="metric"><span>${n}</span><span>${w.metric(i)}%</span></div><div class="bar"><div class="fill" style="width:${w.metric(i)}%"></div></div>`).join('')}<p class="muted">提取 ${G(3)} · 移植 ${G(4)} · 剩余 ${G(2)} · 最高连击 ×${G(6)}</p>${achievement?`<p class="pill">🏆 解锁：${achievement}</p>`:''}</div></div><div class="actions" style="margin-top:18px"><button class="primary" onclick="begin()">再挑战一次</button><button onclick="setup()">选择其他患者</button></div></section><section class="card"><h2>本机排行榜</h2>${board()}</section>`;bindCast();window.scrollTo(0,0);}
 (()=>{try{const bytes=Uint8Array.from(atob(wasmBase64),x=>x.charCodeAt(0));w=new WebAssembly.Instance(new WebAssembly.Module(bytes),{}).exports;$('engine').textContent='● C++ / WASM 已启用';setup()}catch(e){$('engine').textContent='核心载入失败';app.innerHTML='<section class="card"><h2>无法启动 C++ 核心</h2><p>请使用支持 WebAssembly 的现代浏览器，或通过 GitHub Pages / 本地 HTTP 服务打开此文件。</p></section>';console.error(e)}})();
 </script></body></html>
