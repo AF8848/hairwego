@@ -88,6 +88,17 @@ body{background-color:#ffe7b9;background-image:radial-gradient(#dcae7d 1px,trans
   .stagegrid .stat b{font-size:18px}
   .stagegrid .stat{padding:5px 3px}
 }
+
+.stage:before,.stage:after{opacity:.92}
+.stage .hero:before{position:absolute;content:"";inset:9% 5% 2%;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,#ffad90a3,#ff89c346 72%,transparent);filter:blur(14px)}
+.portrait:last-child{background:radial-gradient(ellipse at 50% 52%,#d58279,#894595 49%,#342364 96%)}
+.arena.fever{transition:box-shadow .25s}
+.arena .pop{background:#fffae0;color:#373163;border:1.5px solid #312649;text-shadow:none;font-size:14px;box-shadow:0 2px 0 #24153e}
+.arena .pop.miss{color:#ab204d;background:#ffe3e4}
+@media(prefers-reduced-motion:no-preference){
+  .portrait:last-child canvas{animation:entry-glow 1.25s ease-out}
+  @keyframes entry-glow{0%{filter:brightness(1.65)}70%{filter:brightness(1.06)}100%{filter:none}}
+}
 </style></head><body><div class="wrap"><header><div class="brand">Hair We <b>Go!</b> ✂</div><div class="stamp" id="engine">C++ 核心载入中</div></header><main id="app"><section class="card"><h2>正在启动游戏……</h2><p>如果一直停在此处，当前文件预览可能禁止网页脚本。请用支持 JavaScript 和 WebAssembly 的浏览器，通过网站链接或本地 HTTP 服务打开。</p><noscript><p><b>当前环境没有启用 JavaScript，无法运行游戏。</b></p></noscript></section></main><footer>HAIR WE GO! · 期末专题试玩版<br>娱乐化模拟：毛囊数量、供发区健康度、工具与即时生长均为虚构游戏规则，并非医学指导。</footer></div><script>
 'use strict';
 const wasmBase64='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';
@@ -314,7 +325,9 @@ function act(view, now) {
   }
   const phaseTime=t%3.85;
   const blink=calm?1:clamp(abs(phaseTime-2.7)*14,.045,1);
-  const gaze=calm?0:sin(t*1.85)*4;
+  const pointer=active&&(aim?.point||hoverPoint);
+  const gaze=calm?0:pointer?clamp((pointer.x-200)*.065,-6,6):sin(t*1.85)*4;
+  const lookUp=pointer&&!calm?clamp((pointer.y-197)*.05,-5,4):0;
   const speaking=active&&speech?.speaker===patients[pid].name&&now-speechAt<1650;
   const talk=calm?0:speaking?abs(sin(t*14))*10:star?cycle*6:0;
   const wink=star&&pid===0&&pose>.69;
@@ -326,10 +339,10 @@ function act(view, now) {
     const irisX=x+gaze-side*2;
     if(open>.18){
       ball(x,y,93,eyeSize,26*open,13,snow,0,25);
-      ball(irisX,y-1,104,14,17*open,7,0x553030);
-      ball(irisX,y-2,110,10.8,13*open,4,ink,0,23);
-      ball(irisX-4,y-8*open,114,4.3,4.3*open,2,0xffffff);
-      ball(irisX+5,y+3*open,114,1.8,1.8*open,1.7,snow);
+      ball(irisX,y-1+lookUp,104,14,17*open,7,0x553030);
+      ball(irisX,y-2+lookUp,110,10.8,13*open,4,ink,0,23);
+      ball(irisX-4,y-8*open+lookUp,114,4.3,4.3*open,2,0xffffff);
+      ball(irisX+5,y+3*open+lookUp,114,1.8,1.8*open,1.7,snow);
     }else{
       stroke([[x-18,y,99],[x,y+(happy?-7:6),102],[x+18,y,99]],3.6,ink);
     }
@@ -377,6 +390,7 @@ function act(view, now) {
   }
   // Anchor locks to the scalp, with a separate spring for their tips.
   const spring=calm?0:3*sin(t*2.8-.8)+hit*5+lift*7;
+  const flutter=calm?0:sin(t*3.2)*.022+hit*.09;
   const coverage=star?1:reveal||live&&!donor?view.progress.reduce((sum,v)=>sum+v,0)/5:0;
   const roots=coverage>.1?hair:[0x302034,0x522e2a,0x311d29][pid];
   ball(0,174,-47,113,104,68,roots);
@@ -398,7 +412,7 @@ function act(view, now) {
       const growth=star?1:view.progress[section];
       if(growth<=.005)return;
       const amount=sqrt(growth);
-      ball(x, y+(1-amount)*47+spring*amount,z-32*(1-amount),rx*amount,ry*amount,rz*amount,hair,angle,37,0,tip);
+      ball(x, y+(1-amount)*47+spring*amount,z-32*(1-amount),rx*amount,ry*amount,rz*amount,hair,angle+flutter*sin(x*.06),43,0,tip);
     }
     for(const side of sides){
       const zone=side===-1?0:1;
@@ -497,6 +511,7 @@ function act(view, now) {
     }
   }
   if(live)drawInstrument(view,now,ctx);
+  if(reveal&&!calm)revealShow(ctx,age,happy);
   ctx.resetTransform();
 }
 
@@ -505,7 +520,7 @@ function portrait({pid=p,sty=s,col=c,mood=3,progress=[0,0,0,0,0],id}){
   const role=id.startsWith('pt')?'cast':id;
   const label=role==='play'&&phase()===1?'后脑勺供发区':patients[pid].name;
   const width={hero:560,play:600,mirror:160,cast:200,after:320,before:320}[role];
-  actors.set(id,{pid,style:sty,hue:col,mood,progress,role,sparks:[],turn:0,created:performance.now(),last:-Infinity});
+  actors.set(id,{pid,style:sty,hue:col,mood,progress,role,sparks:[],locks:[],turn:0,created:performance.now(),last:-Infinity});
   return '<canvas data-actor="'+id+'" width="'+width+'" height="'+width*.9+'" role="img" aria-label="'+label+'"></canvas>';
 }
 function bindCast(){
@@ -777,6 +792,7 @@ function burstAt(dot,good,rare){
 function feedback(text,point,bad=false){
   const arena=$('arena'),box=arena.getBoundingClientRect();
   const rect=actors.get('play').studio.ctx.canvas.getBoundingClientRect();
+  arena.querySelector('.pop')?.remove();
   const el=document.createElement('span');
   el.className=bad?'pop miss':'pop';
   el.textContent=text;
@@ -800,6 +816,10 @@ function processSites(dots,point,stroke){
     lastDot=dot;
     if(special){session.precision++;precise=true}
     if(!frenzy())charge=min(10,charge+(special?3:1));
+    if(!reducedMotion.matches){
+      const locks=actors.get('play').locks;
+      locks.push({...dot,start:performance.now()+min(stroke.count,10)*(donor?13:0),height:64+Math.random()*62,rare:special});
+    }
     burstAt(dot,true,special);
   }
   if(!amount){
@@ -820,8 +840,9 @@ function processSites(dots,point,stroke){
     else playNotes([note*1.18],0,.023);
     if(precise)playNotes([988,1319],.052,.023);
     react(combo>=4?5:4);
-    const caption=precise?'精准 ':donor&&stroke.count>1?'连拔 ':!donor&&stroke.count>=3?'连种 '+stroke.count+' · ':'';
-    feedback(caption+'+'+amount,lastDot);
+    const label=precise?'精准 ':donor&&stroke.count>1?'连拔 ':'';
+    const countText=!donor&&stroke.count>1?'连种 ×'+stroke.count:label+'+'+amount;
+    feedback(countText,lastDot);
     if(charge>=10){
       charge=0;
       session.bursts++;
@@ -829,7 +850,8 @@ function processSites(dots,point,stroke){
       announce('慢动作！倒计时减半');
       playNotes([523,659,784,1046],.065);
       say(frenzyLines[p],true,true);
-    }else if(stroke.count>=5&&stroke.count-amount<5){
+    }else if(stroke.count>=5&&!stroke.joked){
+      stroke.joked=true;
       say((donor?yankLines:brushLines)[p],true);
     }else if(Math.floor(combo/5)>Math.floor(previousCombo/5)){
       say(dialogue[p].combo,true);
@@ -851,6 +873,208 @@ function processSites(dots,point,stroke){
 
 // Draw the instrument in the model's coordinates. The targets and the line
 // use the same projected points, even when the patient moves.
+// Secondary animation uses wall time so the instrument always follows the finger.
+function shimmer(ctx,x,y,size,color){
+  ctx.save();
+  ctx.translate(x,y);
+  ctx.scale(size,size);
+  ctx.fillStyle=color;
+  ctx.beginPath();
+  ctx.moveTo(0,-1.32);
+  ctx.quadraticCurveTo(.1,-.1,1,0);
+  ctx.quadraticCurveTo(.1,.1,0,1.32);
+  ctx.quadraticCurveTo(-.1,.1,-1,0);
+  ctx.quadraticCurveTo(-.1,-.1,0,-1.32);
+  ctx.fill();
+  ctx.restore();
+}
+function bead(ctx,x,y,r,color){
+  ctx.fillStyle=color;
+  ctx.beginPath();
+  ctx.arc(x,y,r,0,2*PI);
+  ctx.fill();
+}
+function drawVial(ctx,now,pulse){
+  ctx.save();
+  ctx.translate(40,289);
+  ctx.scale(1+pulse*.09,1-pulse*.11);
+  const glass=ctx.createLinearGradient(-17,0,17,0);
+  glass.addColorStop(0,'#98b5f9a6');
+  glass.addColorStop(.25,'#f9ffff97');
+  glass.addColorStop(.55,'#765dc68a');
+  glass.addColorStop(1,'#88d5ffd4');
+  ctx.beginPath();
+  ctx.moveTo(-12,-24);
+  ctx.lineTo(-12,-18);
+  ctx.quadraticCurveTo(-18,-15,-18,-9);
+  ctx.lineTo(-18,13);
+  ctx.quadraticCurveTo(-18,21,-10,21);
+  ctx.lineTo(10,21);
+  ctx.quadraticCurveTo(18,21,18,13);
+  ctx.lineTo(18,-9);
+  ctx.quadraticCurveTo(18,-15,12,-18);
+  ctx.lineTo(12,-24);
+  ctx.closePath();
+  ctx.fillStyle=glass;
+  ctx.fill();
+  ctx.lineWidth=2;
+  ctx.strokeStyle='#e6faff';
+  ctx.stroke();
+  const level=18-32*clamp(G(3)/G(15));
+  const glow=ctx.createLinearGradient(0,-14,0,20);
+  glow.addColorStop(0,'#fdffab');
+  glow.addColorStop(.4,'#6bffd1');
+  glow.addColorStop(1,'#06b7cf');
+  ctx.save();
+  ctx.clip();
+  ctx.beginPath();
+  const wave=reducedMotion.matches?0:sin(now*.006)*(2+pulse*3);
+  ctx.moveTo(-16,level);
+  ctx.bezierCurveTo(-7,level-wave,8,level+wave,16,level);
+  ctx.lineTo(16,22);
+  ctx.lineTo(-16,22);
+  ctx.fillStyle=glow;
+  ctx.fill();
+  for(let i=0;i<5;i++){
+    const progress=reducedMotion.matches ? .5 : (now*.0007+i*.21)%1;
+    bead(ctx,-10+i*5,18-progress*(18-level),1+i%2,'#ffffff97');
+  }
+  ctx.restore();
+  ctx.fillStyle='#ffffffaa';
+  ctx.fillRect(-14,-8,3,15);
+  ctx.fillStyle='#916bbf';
+  ctx.fillRect(-16,-27,32,6);
+  ctx.fillStyle='#e2fbff';
+  ctx.fillRect(-16,-27,32,3);
+  ctx.fillStyle='#fff';
+  ctx.font='bold 13px system-ui';
+  ctx.textAlign='center';
+  ctx.fillText(G(3)+'/'+G(15),0,38);
+  if(pulse)shimmer(ctx,15,-26,pulse*9,'#fffa9d');
+  ctx.restore();
+}
+function animateLocks(view,ctx,now,donor){
+  let pulse=0;
+  const motion=view.locks;
+  for(const lock of motion){
+    const t=(now-lock.start)/(donor?510:530);
+    if(t<0 || t>1.22)continue;
+    if(donor){
+      const u=min(1,t);
+      const pointAt=v=>({
+        x:lock.x+(40-lock.x)*v,
+        y:lock.y+(263-lock.y)*v-4*v*(1-v)*lock.height
+      });
+      if(t>.87)pulse=max(pulse,sin((t-.87)/.35*PI));
+      if(t>=1)continue;
+      const point=pointAt(u);
+      ctx.save();
+      for(let i=1;i<=7;i++){
+        const trail=pointAt(max(0,u-i*.018));
+        ctx.globalAlpha=.48-i*.057;
+        bead(ctx,trail.x,trail.y,5-i*.5,lock.rare?'#ffd853':'#6cffe3');
+      }
+      ctx.globalAlpha=1;
+      ctx.translate(point.x,point.y);
+      ctx.rotate(-.7+u*5);
+      ctx.scale(1+.3*sin(u*PI),1+.3*sin(u*PI));
+      ctx.beginPath();
+      ctx.moveTo(0,0);
+      ctx.bezierCurveTo(9,-8,-6,-12,1,-19);
+      ctx.strokeStyle='#fff2ca';
+      ctx.lineWidth=4;
+      ctx.stroke();
+      ctx.strokeStyle='#513344';
+      ctx.lineWidth=2;
+      ctx.stroke();
+      bead(ctx,0,0,4.4,lock.rare?'#ffca44':'#72ffde');
+      bead(ctx,-1,-1,1.6,'white');
+      ctx.restore();
+    }else{
+      if(t>=1)continue;
+      const target=view.dots.find(dot=>dot.i===lock.i);
+      if(!target)continue;
+      ctx.save();
+      ctx.translate(target.x,target.y);
+      ctx.globalAlpha=clamp((1-t)*3);
+      const spring=1-Math.exp(-5*t)*cos(13*t);
+      ctx.scale(1,spring);
+      ctx.rotate(.24*sin(t*10));
+      ctx.beginPath();
+      ctx.moveTo(0,0);
+      ctx.quadraticCurveTo(-9,-13,5,-23);
+      ctx.quadraticCurveTo(1,-13,3,-6);
+      ctx.quadraticCurveTo(5,-12,13,-13);
+      ctx.quadraticCurveTo(6,-4,0,0);
+      ctx.strokeStyle='#ffedac';
+      ctx.lineWidth=1.8;
+      ctx.stroke();
+      ctx.fillStyle=colors[c];
+      ctx.fill();
+      shimmer(ctx,7,-21,sin(t*PI)*5,'#fff4b8');
+      ctx.restore();
+    }
+  }
+  view.locks=motion.filter(lock=>now-lock.start<650);
+  if(donor)drawVial(ctx,now,pulse);
+}
+function revealShow(ctx,age,happy){
+  if(age>3.2)return;
+  ctx.save();
+  const fraction=clamp((age-.42)/2.78);
+  ctx.globalAlpha=min(1,fraction*8,(1-fraction)*5);
+  for(let i=0;i<42;i++){
+    const side=i%2?1:-1;
+    const x=200+side*(184-(100+85*sin(i*27))*fraction);
+    const y=345-(280+65*cos(i*5))*4*fraction*(1-fraction)+25*sin(i);
+    ctx.save();
+    ctx.translate(x,y);
+    ctx.rotate(i+fraction*10);
+    ctx.fillStyle=happy?['#ff95c3','#ffdf64','#89ffda','#fdffff'][i%4]:['#9fd9ff','#ae96ff','#ffe2fb'][i%3];
+    ctx.fillRect(-3,-5,6*cos(i+fraction*21),11);
+    ctx.restore();
+  }
+  ctx.restore();
+}
+function paintTool(ctx,donor,closed){
+  const metal=ctx.createLinearGradient(-8,0,9,0);
+  metal.addColorStop(0,'#6d7daa');
+  metal.addColorStop(.26,'#eaffff');
+  metal.addColorStop(.5,'#91a9d0');
+  metal.addColorStop(.88,'#f6ffff');
+  metal.addColorStop(1,'#7698cd');
+  const grip=ctx.createLinearGradient(-7,0,7,0);
+  grip.addColorStop(0,donor?'#d55128':'#4936c8');
+  grip.addColorStop(.4,donor?'#ffc161':'#b39dff');
+  grip.addColorStop(1,donor?'#ff7738':'#6941e2');
+  for(const side of donor?[-1,1]:[0]){
+    const gap=closed?2:6;
+    ctx.beginPath();
+    ctx.moveTo(side*gap,-4);
+    ctx.lineTo(side*6,-21);
+    ctx.lineTo(0,-46);
+    ctx.strokeStyle='#181536';
+    ctx.lineWidth=donor?5:7;
+    ctx.stroke();
+    ctx.strokeStyle=metal;
+    ctx.lineWidth=donor?3.4:4.5;
+    ctx.stroke();
+  }
+  ctx.beginPath();
+  ctx.moveTo(0,-32);
+  ctx.lineTo(0,-55);
+  ctx.strokeStyle='#231e46';
+  ctx.lineWidth=15;
+  ctx.stroke();
+  ctx.strokeStyle=grip;
+  ctx.lineWidth=12;
+  ctx.stroke();
+  ctx.fillStyle='#fffbf5bf';
+  for(let i=0;i<3;i++)ctx.fillRect(-5,-34-3*i,10,1.3);
+  bead(ctx,0,-52,3.8,'#292645');
+  bead(ctx,0,-52,2.3,closed?'#72ffda':'#fff4bd');
+}
+
 function drawInstrument(view,now,ctx){
   const stroke=aim, point=stroke?.point||hoverPoint;
   const donor=phase()===1;
@@ -891,6 +1115,7 @@ function drawInstrument(view,now,ctx){
       ctx.stroke();
     }
   }
+  animateLocks(view,ctx,now,donor);
   if(point){
     const {x,y}=point;
     ctx.translate(x,y);
@@ -901,25 +1126,7 @@ function drawInstrument(view,now,ctx){
     ctx.lineWidth=1.8;
     ctx.stroke();
     ctx.rotate(.68);
-    const gap=stroke?2:6;
-    for(const side of donor?[-1,1]:[0]){
-      ctx.beginPath();
-      ctx.moveTo(side*gap,-5);
-      ctx.lineTo(side*5,-26);
-      ctx.lineTo(0,-52);
-      ctx.strokeStyle='#171536';
-      ctx.lineWidth=donor?6:8;
-      ctx.stroke();
-      ctx.strokeStyle=donor?'#eeffff':ring;
-      ctx.lineWidth=donor?3:5;
-      ctx.stroke();
-    }
-    ctx.beginPath();
-    ctx.moveTo(0,-28);
-    ctx.lineTo(0,-52);
-    ctx.strokeStyle=donor?'#ffb44a':'#8354ed';
-    ctx.lineWidth=donor?6:11;
-    ctx.stroke();
+    paintTool(ctx,donor,!!stroke);
     ctx.rotate(-.68);
     if(stroke&&donor&&stroke.chain.length){
       ctx.fillStyle='#151229';
@@ -1008,7 +1215,9 @@ app.addEventListener('pointerup',e=>{
   }
 });
 
-function showResult(){clearAim();screen='result';cancelAnimationFrame(frame);let score=w.metric(5),m=w.emotion(),rank=score>=95?'SS':score>=85?'S':score>=75?'A':score>=60?'B':'C';if(!resultSaved){resultSaved=true;record.push({name,patient:patients[p].name,score,combo:G(6),bonus:G(16)});record=record.slice(-100);try{localStorage.setItem('hairwego_trial_v1',JSON.stringify(record))}catch(e){}}let progress=Array.from({length:5},(_,i)=>w.count(i)/w.cap(i));let achievement=G(4)===0?'一毛不拔':G(4)===G(15)&&w.metric(1)===100?'神之双手':(progress[0]+progress[3]>1.2&&progress[1]+progress[4]===0||progress[1]+progress[4]>1.2&&progress[0]+progress[3]===0)?'阴阳头大师':G(6)>=30?'毛囊机关枪':score===100?'毛囊之神':'';app.innerHTML=`<section class="card"><div class="eyebrow">SURGERY COMPLETE</div><h1>手术结束！</h1>
+function showResult(){clearAim();
+if(sound)playNotes(w.emotion()>=3?[523,659,784,1046,1319]:[392,330,293,220],.10,.036,'triangle');
+screen='result';cancelAnimationFrame(frame);let score=w.metric(5),m=w.emotion(),rank=score>=95?'SS':score>=85?'S':score>=75?'A':score>=60?'B':'C';if(!resultSaved){resultSaved=true;record.push({name,patient:patients[p].name,score,combo:G(6),bonus:G(16)});record=record.slice(-100);try{localStorage.setItem('hairwego_trial_v1',JSON.stringify(record))}catch(e){}}let progress=Array.from({length:5},(_,i)=>w.count(i)/w.cap(i));let achievement=G(4)===0?'一毛不拔':G(4)===G(15)&&w.metric(1)===100?'神之双手':(progress[0]+progress[3]>1.2&&progress[1]+progress[4]===0||progress[1]+progress[4]>1.2&&progress[0]+progress[3]===0)?'阴阳头大师':G(6)>=30?'毛囊机关枪':score===100?'毛囊之神':'';app.innerHTML=`<section class="card"><div class="eyebrow">SURGERY COMPLETE</div><h1>手术结束！</h1>
 <div class="round"><b>${session.earned?'★ '+challenges[p][0]:'挑战 · '+challenges[p][1]}</b>
 <span>一划最多拔 ${session.pluck} 颗</span><span>一笔最多种 ${session.brush} 颗</span>
 <span>精准 ${session.precision} 次</span><span>慢动作 ${session.bursts} 次</span></div><div class="resultgrid"><div><div class="compare"><div class="portrait">${portrait({mood:2,id:'before'})}<b>BEFORE · 术前</b></div><div class="portrait">${portrait({mood:m,progress,id:'after'})}<b>AFTER · 术后</b></div></div><div class="quote" style="margin-top:12px">${['😡','😭','😕','😊','😆','🤩'][m]} ${moods[m]}：「${dialogue[p].end[m>=4?0:1]}」</div></div><div><div class="eyebrow">PATIENT SATISFACTION</div><div class="bigscore">${score}<span style="font-size:24px;letter-spacing:0"> /100</span></div><span class="rank">${rank} RANK</span>${['植发完成度 · 35%','操作准确度 · 20%','区域均匀度 · 15%','患者需求 · 20%','供发区状态 · 10%'].map((n,i)=>`<div class="metric"><span>${n}</span><span>${w.metric(i)}%</span></div><div class="bar"><div class="fill" style="width:${w.metric(i)}%"></div></div>`).join('')}<p class="muted">提取 ${G(3)} · 移植 ${G(4)} · 剩余 ${G(2)} · 最高连击 ×${G(6)}</p>${achievement?`<p class="pill">🏆 解锁：${achievement}</p>`:''}</div></div><div class="actions" style="margin-top:18px"><button class="primary" onclick="begin()">再挑战一次</button><button onclick="setup()">选择其他患者</button></div></section><section class="card"><h2>本机排行榜</h2>${board()}</section>`;bindCast();window.scrollTo(0,0);}
