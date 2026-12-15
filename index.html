@@ -2,15 +2,8 @@
 *{box-sizing:border-box} :root{--ink:#292b39;--paper:#fff9e9;--mint:#b5e9ce;--orange:#ffb64a;--pink:#f5a7b7;--line:#35333d} body{margin:0;background:#f6dfb3;color:var(--ink);font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif;min-height:100vh;background-image:radial-gradient(#d6b98a 1px,transparent 1px);background-size:19px 19px} button,input{font:inherit}button{cursor:pointer;border:2px solid var(--line);border-radius:12px;background:#fff9e9;color:var(--ink);padding:10px 15px;font-weight:800;box-shadow:0 3px 0 var(--line);touch-action:manipulation}button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--line)}button:disabled{opacity:.45;cursor:default;box-shadow:none}button.primary{background:var(--orange)}button.active{background:var(--mint);outline:2px solid #fff;outline-offset:-5px}button.small{font-size:12px;padding:7px 10px}.wrap{max-width:1040px;margin:auto;padding:18px 16px 40px}header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:17px} .brand{font-size:clamp(25px,5vw,43px);font-weight:1000;letter-spacing:-2px;line-height:1;text-shadow:2px 2px #fff3d0;transform:rotate(-2deg)} .brand b{color:#b94350} .stamp{font-size:11px;font-weight:900;letter-spacing:1px;border:2px solid var(--line);background:var(--mint);border-radius:99px;padding:6px 9px;white-space:nowrap} .card{border:2px solid var(--line);border-radius:20px;background:var(--paper);box-shadow:4px 5px 0 var(--line);padding:18px;margin-bottom:18px} .eyebrow{font-size:11px;letter-spacing:2px;font-weight:900;color:#8b5f49}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,5vw,48px);line-height:1.15;margin:6px 0 10px}h2{font-size:22px;margin:3px 0 12px}h3{font-size:17px}.muted{font-size:13px;color:#71665a;line-height:1.6}.intro{display:grid;grid-template-columns:1fr 280px;align-items:center;gap:10px;background:#fff0c8}.hero{max-height:230px;width:100%}.pill{display:inline-block;background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:3px 9px;font-size:12px;font-weight:800;margin:8px 3px 0 0} .patientgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.patient{display:block;text-align:left;padding:9px;background:#fff;min-width:0}.patient svg{width:100%;height:116px;display:block;background:#f5e7cb;border-radius:8px}.patient strong{display:block;font-size:15px;margin-top:6px}.patient span{font-size:11px;color:#685e52}.setup{display:grid;grid-template-columns:1fr 1fr;gap:15px}.styles,.colors,.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.colors button{width:38px;height:38px;padding:0;border-radius:50%;font-size:20px;text-shadow:0 1px #000;color:white}.preview{background:#e9f3dd;border-radius:12px;border:2px dashed #a0b29d;display:grid;grid-template-columns:110px 1fr;align-items:center;padding:8px;margin:10px 0}.preview svg{width:110px}.input{width:100%;border:2px solid var(--line);border-radius:10px;padding:11px;margin:8px 0;background:white}.quote{border:2px solid var(--line);background:#fff;padding:11px 14px;border-radius:12px;font-weight:800;line-height:1.45;font-size:14px;min-height:44px}.stagegrid{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:15px;align-items:start}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:12px 0}.stat{border:1.5px solid var(--line);border-radius:10px;padding:7px;background:white;min-width:0}.stat small{display:block;font-size:10px;color:#77685a;white-space:nowrap}.stat b{display:block;font-size:clamp(19px,4vw,30px);line-height:1.15;font-variant-numeric:tabular-nums}.stat.timer{background:#ffd787}.bar{height:9px;background:#e8d8bd;border:1.5px solid var(--line);border-radius:30px;overflow:hidden;margin:6px 0 12px}.fill{height:100%;background:#63b889;transition:width .12s}.arena{position:relative;background:#e2f1de;border:2px solid var(--line);border-radius:15px;overflow:hidden;touch-action:manipulation}.arena svg{display:block;width:100%;max-height:470px;user-select:none;touch-action:none}.arena svg [data-i]{cursor:crosshair}.event{position:absolute;left:8px;top:8px;background:#ffd875;border:2px solid var(--line);border-radius:8px;padding:5px 9px;font-size:12px;font-weight:900;pointer-events:none}.legend{font-size:12px;color:#655d54;margin:8px 0;line-height:1.6}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 3px 0 8px}.tool{display:block;width:100%;margin:8px 0;text-align:left;font-size:13px}.tool small{display:block;font-weight:500;font-size:11px}.side .card{padding:12px;box-shadow:2px 3px 0 var(--line)}.zone{display:grid;grid-template-columns:63px 1fr 35px;align-items:center;gap:4px;font-size:11px;margin:7px 0}.zone .bar{margin:0;height:8px}.flash{animation:shake .18s alternate infinite}@keyframes shake{from{transform:translateX(-4px)}to{transform:translateX(4px)}}.compare{display:grid;grid-template-columns:1fr 1fr;gap:9px}.portrait{background:#e4edda;border:2px solid var(--line);border-radius:13px;text-align:center;padding:6px;overflow:hidden}.portrait svg{width:100%;max-height:265px;display:block}.portrait b{font-size:12px;letter-spacing:1px}.resultgrid{display:grid;grid-template-columns:1.15fr 1fr;gap:15px}.bigscore{font-size:66px;font-weight:1000;line-height:1;letter-spacing:-4px}.rank{display:inline-block;border:2px solid var(--line);background:#ffd475;border-radius:10px;font-size:22px;padding:4px 12px;font-weight:900}.metric{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-top:9px}.table{width:100%;border-collapse:collapse;font-size:13px}.table th,.table td{padding:8px 5px;border-bottom:1px solid #d8cbb6;text-align:left}.table th{font-size:11px;color:#806a56}footer{text-align:center;font-size:11px;line-height:1.6;color:#716453;margin-top:18px}.hide{display:none!important}.note{font-size:11px;color:#735b48;margin-top:12px;line-height:1.5}.tag{font-weight:900;color:#9d354c}.pop{position:absolute;pointer-events:none;font-weight:1000;font-size:23px;color:#167b53;text-shadow:1px 1px white;animation:pop .55s ease-out forwards}@keyframes pop{to{transform:translateY(-28px);opacity:0}}@media(max-width:680px){.wrap{padding:14px 10px 28px}.card{padding:12px;box-shadow:3px 4px 0 var(--line)}.intro{grid-template-columns:1fr 120px}.hero{max-height:160px}.setup,.stagegrid,.resultgrid{grid-template-columns:1fr}.patient svg{height:86px}.patient strong{font-size:12px}.patient span{font-size:10px}.side{display:grid;grid-template-columns:1fr 1fr;gap:8px}.side .card{margin-bottom:0}.tool{padding:8px}.stats{gap:4px}.stat{padding:6px}.preview{grid-template-columns:90px 1fr}.preview svg{width:90px}.arena svg{max-height:410px}.brand{letter-spacing:-1px}}
 .arena{background:radial-gradient(ellipse,#f0ffea,#accfbe);touch-action:none}.clinic-talk{min-height:70px;margin-top:8px;background:#fff5d8}.clinic-talk strong{display:block;font-size:12px;color:#903b51}.clinic-talk[data-miss="true"],.timer.urgent{background:#ffccd8}.aim-mark{position:absolute;width:32px;height:32px;border:2px solid #17473f;color:#17473f;border-radius:50%;display:grid;place-items:center;transform:translate(-50%,-50%);pointer-events:none;z-index:4;background:#dcfff64d}.target-ring{animation:ring .45s infinite alternate}@keyframes ring{to{opacity:.3}}.pop{pointer-events:none;z-index:3;background:#ffffdf;padding:3px 7px;border-radius:15px}.pop.miss{background:#ffced9;color:#861b36}@media(prefers-reduced-motion:reduce){.target-ring,.flash,.pop{animation:none!important}}
 
-
-
-
-
-
-
 .patient-fx{position:absolute;z-index:2;pointer-events:none;left:73%;top:18%;font-size:clamp(32px,8vw,65px);font-weight:1000;color:#a42749;text-shadow:2px 2px white;animation:reaction-fx .62s ease-out both}
 .patient-fx.good{color:#935013}.arena .pop{z-index:4}.arena .aim-mark{z-index:5}
-
 
 @keyframes reaction-fx{0%{opacity:0;transform:translateY(12px) scale(.4) rotate(-22deg)}28%{opacity:1;transform:translateY(0) scale(1.25) rotate(10deg)}65%{opacity:1}100%{opacity:0;transform:translateY(-24px) rotate(-5deg)}}
 body{background-color:#ffe7b9;background-image:radial-gradient(#dcae7d 1px,transparent 1px);background-size:21px 21px}
@@ -68,6 +61,33 @@ body{background-color:#ffe7b9;background-image:radial-gradient(#dcae7d 1px,trans
 }
 @media(prefers-reduced-motion:reduce){.stage:before,.stage:after,.patient-fx{animation:none}}
 
+ 
+.fuel{display:flex;align-items:center;gap:10px;margin:8px 0 12px;font-size:13px;font-weight:800}
+.track{border:2px solid #2a2544;background:#342454;border-radius:99px;height:13px;flex:1;overflow:hidden}
+#energy{transform-origin:left;background:linear-gradient(90deg,#20d4cc,#79ffac,#ffe364);height:100%;transition:transform .12s linear}
+.arena.fever{box-shadow:inset 0 0 0 4px #ffe572,inset 0 0 35px #ffb64aba;background:radial-gradient(ellipse at 50% 42%,#a9468c,#5d2878 55%,#241443 98%)}
+#callout{background:#ffe779;color:#382148;border:2px solid #281a47;position:absolute;bottom:6%;left:0;right:0;margin:auto;width:fit-content;max-width:94%;z-index:3;pointer-events:none;font-size:clamp(14px,2vw,20px);font-weight:950;padding:6px 16px;box-shadow:0 4px 0 #261735;border-radius:20px}
+#drawing canvas{cursor:crosshair;user-select:none;-webkit-touch-callout:none}
+.arena{user-select:none}
+#mission,.missionPreview,.round{font-size:13px;font-weight:850;color:#6b365f}
+.missionPreview{margin:0 0 12px}
+.round{display:flex;flex-wrap:wrap;gap:8px 14px;margin:12px 0;background:#ffefbb;border-radius:12px;padding:12px}
+.round b{color:#942747}
+#advance.ready{background:#89ebbb}
+.arena .pop{font-size:16px;white-space:nowrap}
+.clinic-talk{min-height:76px}
+@media(max-width:680px){
+  .fuel{font-size:11px;gap:6px}
+  .stagegrid .card{padding:10px}
+  .stagegrid h2{font-size:18px;margin-bottom:6px}
+  .stagegrid .stats{margin:6px 0}
+  .stagegrid .actions{gap:6px}
+  #advance{font-size:13px;padding:10px}
+  .stagegrid .actions .small{padding:8px 6px}
+  .stagegrid .legend{font-size:11px}
+  .stagegrid .stat b{font-size:18px}
+  .stagegrid .stat{padding:5px 3px}
+}
 </style></head><body><div class="wrap"><header><div class="brand">Hair We <b>Go!</b> ✂</div><div class="stamp" id="engine">C++ 核心载入中</div></header><main id="app"><section class="card"><h2>正在启动游戏……</h2><p>如果一直停在此处，当前文件预览可能禁止网页脚本。请用支持 JavaScript 和 WebAssembly 的浏览器，通过网站链接或本地 HTTP 服务打开。</p><noscript><p><b>当前环境没有启用 JavaScript，无法运行游戏。</b></p></noscript></section></main><footer>HAIR WE GO! · 期末专题试玩版<br>娱乐化模拟：毛囊数量、供发区健康度、工具与即时生长均为虚构游戏规则，并非医学指导。</footer></div><script>
 'use strict';
 const wasmBase64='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';
@@ -76,8 +96,6 @@ const patients=[{name:'阿杰',title:'明天结婚的新郎',goal:40,style:0,col
 const hairstyles=['韩系中分','超级油头','爆炸头','冲天莫西干'], colorNames=['自然黑','深棕','金黄','火焰红','梦幻紫','薄荷绿','银白'], colors=['#302a2a','#815136','#d4a63d','#cc4058','#7957b0','#39996c','#aaaab5'];
 const zoneNames=['左头顶','右头顶','中央','左发际线','右发际线'];
 const moods=['暴怒','悲伤','疑惑','满意','开心','狂喜'];
-
-
 
 let w, p=0,s=0,c=0,name='玩家', screen='setup', frame=0,last=0, lastPhase=0, resultSaved=false, statusText='', sound=true, record=[];let audio;
 try{record=JSON.parse(localStorage.getItem('hairwego_trial_v1')||'[]');if(!Array.isArray(record))record=[];}catch(e){}
@@ -199,7 +217,7 @@ function act(view, now) {
   const reactionTime=active&&reaction?(reaction.until-now)/700:0;
   const miss=reactionTime>0&&reaction.mood===0;
   const hit=calm?0:sin(PI*clamp(reactionTime));
-  const excitement=active&&G(5)>=4;
+  const excitement=active&&(G(5)>=4||frenzy(now));
   const surprise=active&&G(13)===1;
   const happy=star||reveal&&view.mood>=3||excitement;
   const frown=miss||reveal&&view.mood<3;
@@ -478,6 +496,7 @@ function act(view, now) {
       ctx.restore();
     }
   }
+  if(live)drawInstrument(view,now,ctx);
   ctx.resetTransform();
 }
 
@@ -486,7 +505,7 @@ function portrait({pid=p,sty=s,col=c,mood=3,progress=[0,0,0,0,0],id}){
   const role=id.startsWith('pt')?'cast':id;
   const label=role==='play'&&phase()===1?'后脑勺供发区':patients[pid].name;
   const width={hero:560,play:600,mirror:160,cast:200,after:320,before:320}[role];
-  actors.set(id,{pid,style:sty,hue:col,mood,progress,role,turn:0,created:performance.now(),last:-Infinity});
+  actors.set(id,{pid,style:sty,hue:col,mood,progress,role,sparks:[],turn:0,created:performance.now(),last:-Infinity});
   return '<canvas data-actor="'+id+'" width="'+width+'" height="'+width*.9+'" role="img" aria-label="'+label+'"></canvas>';
 }
 function bindCast(){
@@ -527,31 +546,6 @@ app.addEventListener('lostpointercapture',e=>{
   if(actor?.drag?.id===e.pointerId)actor.drag=null;
 });
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 function board(){let rows=record.slice().sort((a,b)=>b.score-a.score||b.bonus-a.bonus||b.combo-a.combo).slice(0,8);return `<table class="table"><thead><tr><th>排名</th><th>玩家</th><th>患者</th><th>评分</th><th>连击</th></tr></thead><tbody>${rows.length?rows.map((r,i)=>`<tr><td>${i+1}</td><td>${esc(r.name)}</td><td>${esc(r.patient)}</td><td><b>${r.score}</b></td><td>${r.combo}</td></tr>`).join(''):'<tr><td colspan="5">还没有纪录，快来挑战！</td></tr>'}</tbody></table>`;}
 function setup(){
   clearAim();
@@ -576,12 +570,13 @@ function setup(){
         </button>`).join('')}
       </div>
       <p class="request">${['M 型脱发','头顶稀疏','全头改造'][p]} · 目标 ${q.goal} 单位<br>想要 <b>${hairstyles[q.style]} / ${colorNames[q.color]}</b></p>
+      <div class="missionPreview">★ ${challenges[p][0]} · ${challenges[p][1]}</div>
       <div class="styles">${hairstyles.map((v,i)=>`<button class="small ${s===i?'active':''}" aria-pressed="${s===i}" onclick="pickStyle(${i})">${v}</button>`).join('')}</div>
       <div class="colors">${colors.map((v,i)=>`<button aria-label="${colorNames[i]}" aria-pressed="${c===i}" title="${colorNames[i]}" style="background:${v}" onclick="pickColor(${i})">${c===i?'✓':''}</button>`).join('')}</div>
       <p class="muted">${hairstyles[s]} / ${colorNames[c]} · ${s===q.style&&c===q.color?'完全符合患者需求！':'患者已经开始怀疑你了……'}</p>
       <div class="sign"><input class="input" id="player" aria-label="玩家名称" maxlength="20" value="${esc(name)}" oninput="nameChanged(this.value)" placeholder="玩家名称"><button class="small" onclick="toggleSound()" id="sound">音效 ${sound?'开':'关'}</button></div>
       <button class="primary play" onclick="begin()">开始毛囊提取 →</button>
-      <p class="muted rules">20 秒提取，60 秒植发。点绿色或金色目标有加成，避开脸和已经处理过的位置。</p>
+      <p class="muted rules">划过毛囊，松手连拔。植发笔可以一路滑着种。集满 10 能量，开启 4 秒慢动作！</p>
     </div>
   </section>
   <section class="card"><h2>本机排行榜</h2>${board()}</section>`;
@@ -620,14 +615,7 @@ function react(mood,miss=false){
   if(reducedMotion.matches||(!miss&&G(5)%4!==0))return;
   const arena=$('arena');
 
-
-
-
-
-
-
-
-  if(!miss&&G(5)%4!==0)return;
+  
   arena.querySelector('.patient-fx')?.remove();
   const fx=document.createElement('span');
   fx.className='patient-fx'+(miss?'':' good');
@@ -636,10 +624,14 @@ function react(mood,miss=false){
   arena.append(fx);
   setTimeout(()=>fx.remove(),650);
 }
-function begin(){if(!w)return;name=name.trim()||'玩家';w.start(p,s,c,Date.now()>>>0);screen='game';lastPhase=0;last=0;resultSaved=false;statusText='准备好了吗？';beep();renderGame(true);frame=requestAnimationFrame(loop)}
+function begin(){if(!w)return;newRound();name=name.trim()||'玩家';w.start(p,s,c,Date.now()>>>0);screen='game';lastPhase=0;last=0;resultSaved=false;statusText='准备好了吗？';beep();renderGame(true);frame=requestAnimationFrame(loop)}
 const eventText=['','阿嚏！患者头部晃动！','患者睡着了，目标移动变慢。','幸运事件！','嗝！精准目标重新排列。'];
-function renderGame(rebuild=false){let ph=phase();if(ph===3){showResult();return}let donor=ph===1;if(rebuild||lastPhase!==ph){lastPhase=ph;clearAim();eventSeen=0;warned=false;reaction=null;say(donor?dialogue[p].start:'镜子先收起来，左边还在施工，右边已经在试营业。',donor,true);statusText=donor?'医生，别把我剩下的头发全拔光！':'毛囊库存已就绪，开始造型吧！';app.innerHTML=`<div class="stagegrid"><section class="card"><div class="eyebrow">STAGE ${donor?'01 / EXTRACTION':'02 / IMPLANTATION'}</div><h2>${donor?'毛囊提取 · 后脑勺':'植发手术 · 正面'}</h2><div class="stats"><div class="stat timer"><small>倒计时</small><b id="time"></b></div><div class="stat"><small>毛囊库存</small><b id="stock"></b></div><div class="stat"><small>${donor?'已提取':'植发进度'}</small><b id="quantity"></b></div><div class="stat"><small>COMBO</small><b id="combo"></b></div></div><div class="bar"><div id="timebar" class="fill"></div></div><div class="arena" id="arena"><div id="drawing">${portrait({id:'play'})}</div>${donor?'<div class="mirror">'+portrait({id:'mirror'})+'</div>':''}<div class="event hide" id="event"></div></div><div class="legend"><i style="background:#fbe4bc;border:1px solid #b09b70"></i>普通 +1 <i style="background:#80e4aa"></i>移动精准点 +2 <i style="background:#ffcf45"></i>金色 +3 · 可按住拖动瞄准，松手操作</div><div class="quote clinic-talk" id="quote" role="status"><strong id="speaker"></strong><span id="speech"></span></div><div class="actions" style="margin-top:12px"><button class="primary" onclick="nextPhase()">${donor?'结束提取，开始植发 →':'完成手术，查看成果 →'}</button><button class="small" onclick="leave()">返回首页</button></div></section><aside class="side"><section class="card"><h3>${donor?'提取目标':'植发工具'}</h3><div id="tools"></div></section><section class="card"><h3>${donor?'供发区状态':'区域进度'}</h3><div id="regions"></div><p class="note" id="detail"></p></section></aside></div>`;bindCast();window.scrollTo(0,0);}
-$('time').textContent=(G(1)/1000).toFixed(1)+'s';$('stock').textContent=G(2);$('quantity').textContent=donor?G(3):G(4)+'/'+G(15);$('combo').textContent='×'+G(5);$('timebar').style.width=100*G(1)/(donor?20000:60000)+'%';const event=G(13);
+function renderGame(rebuild=false){let ph=phase();if(ph===3){showResult();return}let donor=ph===1;if(rebuild||lastPhase!==ph){lastPhase=ph;clearAim();resetStage();eventSeen=0;warned=false;reaction=null;say(donor?dialogue[p].start:'镜子先收起来，左边还在施工，右边已经在试营业。',donor,true);statusText=donor?'医生，别把我剩下的头发全拔光！':'毛囊库存已就绪，开始造型吧！';app.innerHTML=`<div class="stagegrid"><section class="card"><div class="eyebrow">STAGE ${donor?'01 / EXTRACTION':'02 / IMPLANTATION'}</div><h2>${donor?'毛囊提取 · 后脑勺':'植发手术 · 正面'}</h2><div class="stats"><div class="stat timer"><small>倒计时</small><b id="time"></b></div><div class="stat"><small>毛囊库存</small><b id="stock"></b></div><div class="stat"><small>${donor?'已提取':'植发进度'}</small><b id="quantity"></b></div><div class="stat"><small>COMBO</small><b id="combo"></b></div></div><div class="bar"><div id="timebar" class="fill"></div></div><div class="fuel"><strong id="energyText"></strong><div class="track"><div id="energy"></div></div><span id="gestureTip"></span></div>
+<div class="arena" id="arena"><div id="callout" hidden></div><div id="drawing">${portrait({id:'play'})}</div>${donor?'<div class="mirror">'+portrait({id:'mirror'})+'</div>':''}<div class="event hide" id="event"></div></div><div class="legend"><b>${donor?'划过圆点，松手连拔':'普通笔滑动连种，其他工具单点使用'}</b> · 绿点 +2，金点 +3</div>
+<div id="mission"></div>
+<div class="quote clinic-talk" id="quote" role="status"><strong id="speaker"></strong><span id="speech"></span></div><div class="actions" style="margin-top:12px"><button id="advance" class="primary" onclick="nextPhase()">${donor?'结束提取，开始植发 →':'完成手术，查看成果 →'}</button><button class="small" onclick="leave()">返回首页</button><button class="small" onclick="toggleSound()" id="sound">音效 ${sound?"开":"关"}</button></div></section><aside class="side"><section class="card"><h3>${donor?'提取目标':'植发工具'}</h3><div id="tools"></div></section><section class="card"><h3>${donor?'供发区状态':'区域进度'}</h3><div id="regions"></div><p class="note" id="detail"></p></section></aside></div>`;bindCast();updateChallenge();window.scrollTo(0,0);}
+updateEnergy(performance.now());
+$('time').textContent=(G(1)/1000).toFixed(1)+'s';$('stock').textContent=G(2);$('quantity').textContent=(donor?G(3):G(4))+'/'+G(15);$('combo').textContent='×'+G(5);$('timebar').style.width=100*G(1)/(donor?20000:60000)+'%';const event=G(13);
 if(event!==eventSeen){
   eventSeen=event;
   if(event)say(eventJokes[event],false,true);
@@ -657,95 +649,368 @@ if($('speech').textContent!==speech.line){
 }
 
 const actor=actors.get('play');
+const revision=[G(3),G(4),G(6),G(9),G(10),G(11),G(12),G(16),G(18),G(19)].join(',');
+if(actor.revision===revision)return;
+actor.revision=revision;
 if(!donor)actor.progress=Array.from({length:5},(_,i)=>w.count(i)/w.cap(i));
 if(donor){$('tools').innerHTML=`<p class="muted">建议提取 ${G(15)} 单位。超过 ${G(15)+10} 单位会降低游戏中的供发区健康度。</p>`;$('regions').innerHTML=`<div class="bigscore" style="font-size:36px">${G(19)}%</div><div class="bar"><div class="fill" style="width:${G(19)}%"></div></div>`;}else{let tk=[G(9),G(10),G(11),G(12)].join(',');if($('tools').dataset.key!==tk){$('tools').dataset.key=tk;$('tools').innerHTML=[[0,'普通植发笔','每次 1 单位'],[1,'超级植发枪','最多 3 单位 · 剩 '+G(9)+' 次'],[2,'神奇生发药水','最多 5 单位 · 剩 '+G(10)+' 次'],[3,'头皮扫描仪','提示最缺区域 · 剩 '+G(11)+' 次']].map(([i,n,d])=>`<button class="tool ${G(12)===i?'active':''}" ${i>0&&G(8+i)===0?'disabled':''} onclick="useTool(${i})">${n}<small>${d}</small></button>`).join('');}$('regions').innerHTML=zoneNames.map((n,i)=>`<div class="zone"><span>${n}</span><div class="bar"><div class="fill" style="width:${100*w.count(i)/w.cap(i)}%"></div></div><b>${w.count(i)}/${w.cap(i)}</b></div>`).join('');}
 $('detail').textContent=`最高连击 ×${G(6)} · 奖励 ${G(16)} 分 · 准确率 ${w.metric(1)}%`;}
-function loop(t){if(screen!=='game')return;if(last)w.tick(Math.min(1000,Math.max(0,Math.round(t-last))));last=t;renderGame();if(screen==='game')frame=requestAnimationFrame(loop)}
+function loop(t){
+  if(screen!=='game')return;
+  if(finishAt&&t>=finishAt){
+    nextPhase();
+    return;
+  }
+  if(last&&!finishAt){
+    const elapsed=clamp(t-last,0,1000);
+    w.tick(Math.round(elapsed*(frenzy(t) ? .5 : 1)));
+  }
+  last=t;
+  renderGame();
+  if(screen==='game')frame=requestAnimationFrame(loop);
+}
 function nextPhase(){if(screen!=='game')return;w.advance();last=0;renderGame(true)}function leave(){if(confirm('确定离开本局？成绩不会保存。'))setup()}function useTool(i){
+  if(aim||finishAt)return;
   w.selectTool(i);
   say(['普通植发笔就位，开始精装修。','别紧张，要发射的是毛囊。','药水就位，本店禁止拿它泡奶茶。','扫描中，正在寻找最需要支援的头皮。'][i],false,true);
   renderGame();
   beep();
 }
-function clearAim(){
-  aim?.marker.remove();
-  aim=null;
+// The C++ core validates each site and owns inventory, combo and score.
+let session, charge, frenzyEnd, finishAt, hoverPoint;
+const challenges=[
+  ['婚礼急救王','一次连拔 5 颗','司仪，暂停找帽子！我有头发了！'],
+  ['精准绩效奖','命中 3 次绿点或金点','这三颗毛囊单独列入年终表扬。'],
+  ['发际线铁人','一笔种下 8 颗','一组八下！医生，你练过啊！']
+];
+const frenzyLines=[
+  '时间慢下来了！是我婚礼的慢镜头吗？',
+  '一分钟掰成两分钟用，这位医生适合当主管。',
+  '慢动作回放！快拍，我要发健身群！'
+];
+const yankLines=[
+  '等一下！我后天还要度蜜月，后面也要见人！',
+  '整排调岗？人事部知道这件事吗？',
+  '头发也能团购？再来一组！'
+];
+const brushLines=[
+  '你这手法，婚礼签到簿也帮我签一下？',
+  '新员工排好队，一个一个进毛孔！',
+  '这条发际线，比我的腹肌还整齐！'
+];
+function newRound(){
+  session={pluck:0,brush:0,precision:0,bursts:0,earned:false};
 }
-function moveAim(e){
-  if(aim?.pointer!==e.pointerId)return;
-  const box=aim.arena.getBoundingClientRect();
-  aim.marker.style.left=(e.clientX-box.left)+'px';
-  aim.marker.style.top=(e.clientY-box.top)+'px';
+function resetStage(){
+  charge=0;
+  frenzyEnd=0;
+  finishAt=0;
+  hoverPoint=null;
+}
+function frenzy(now=performance.now()){return now<frenzyEnd}
+function strokeLimit(){return frenzy()?12:5}
+function playNotes(notes,spacing=.05,volume=.035,type='sine'){
+  if(!sound||!audio)return;
+  notes.forEach((hz,i)=>{
+    const at=audio.currentTime+spacing*i;
+    const osc=audio.createOscillator(), gain=audio.createGain();
+    osc.type=type;
+    osc.frequency.setValueAtTime(hz,at);
+    osc.frequency.exponentialRampToValueAtTime(hz*1.12,at+.09);
+    gain.gain.setValueAtTime(.0001,at);
+    gain.gain.exponentialRampToValueAtTime(volume,at+.006);
+    gain.gain.exponentialRampToValueAtTime(.0001,at+.15);
+    osc.connect(gain).connect(audio.destination);
+    osc.start(at);
+    osc.stop(at+.16);
+  });
+}
+const scaleNotes=[330,392,440,523,587,659,784,880,1046,1175,1319,1568];
+function updateEnergy(now){
+  const hot=frenzy(now);
+  const energy=$('energy');
+  const text=hot?'慢动作 '+((frenzyEnd-now)/1000).toFixed(1)+'s':'能量 '+charge+'/10';
+  if($('energyText').textContent!==text)$('energyText').textContent=text;
+  energy.style.transform='scaleX('+(hot?(frenzyEnd-now)/4000:charge/10)+')';
+  $('arena').classList.toggle('fever',hot);
+  const tip=phase()===1?(hot?'一划最多 12 颗':'一划最多 5 颗'):(hot?'植发笔吸附增强':'普通笔可连续种植');
+  if($('gestureTip').textContent!==tip)$('gestureTip').textContent=tip;
+}
+function announce(text){
+  const tag=$('callout');
+  tag.textContent=text;
+  tag.hidden=false;
+  if(!reducedMotion.matches)tag.animate([
+    {transform:'translateY(12px) scale(.75)',opacity:0},
+    {transform:'translateY(0) scale(1.06)',opacity:1,offset:.24},
+    {transform:'scale(1)',opacity:1}
+  ],{duration:300});
+  clearTimeout(announce.timer);
+  announce.timer=setTimeout(()=>tag.hidden=true,1250);
+}
+function challengeProgress(){
+  return [session.pluck,session.precision,session.brush][p];
+}
+function updateChallenge(){
+  const goal=[5,3,8][p];
+  const done=challengeProgress()>=goal;
+  const text=done?'★ '+challenges[p][0]:'挑战 · '+challenges[p][1]+'  '+challengeProgress()+'/'+goal;
+  if($('mission').textContent!==text)$('mission').textContent=text;
+  if(done&&!session.earned){
+    session.earned=true;
+    announce('★ '+challenges[p][0]);
+    say(challenges[p][2],true,true);
+    playNotes([659,830,988,1319],.065);
+  }
+}
+function burstAt(dot,good,rare){
+  if(reducedMotion.matches||!dot)return;
+  const sparks=actors.get('play').sparks;
+  for(let i=0;i<(rare?14:6);i++){
+    const angle=2*PI*i/(rare?14:6);
+    const speed=13+Math.random()*24;
+    sparks.push({x:dot.x,y:dot.y,dx:cos(angle)*speed,dy:sin(angle)*speed-12,
+      time:performance.now(),color:good?(rare?'#ffdc40':i%2?'#70ffda':'#fff9ce'):'#ff749a'});
+  }
+  if(sparks.length>96)sparks.splice(0,sparks.length-96);
+}
+function feedback(text,point,bad=false){
+  const arena=$('arena'),box=arena.getBoundingClientRect();
+  const rect=actors.get('play').studio.ctx.canvas.getBoundingClientRect();
+  const el=document.createElement('span');
+  el.className=bad?'pop miss':'pop';
+  el.textContent=text;
+  el.style.left=clamp(point.x*rect.width/400+rect.left-box.left-10,5,box.width-96)+'px';
+  el.style.top=clamp(point.y*rect.height/360+rect.top-box.top-25,6,box.height-35)+'px';
+  arena.append(el);
+  setTimeout(()=>el.remove(),570);
+}
+function processSites(dots,point,stroke){
+  let amount=0, precise=false, miss=false, lastDot;
+  const donor=phase()===1;
+  const previousCombo=G(5);
+  for(const dot of dots){
+    if(!donor&&(G(2)===0||G(4)>=G(15)))break;
+    const special=dot.i>=0&&dot.i===G(7);
+    const n=w.click(dot.i);
+    if(n<0){miss=true;break}
+    if(!n)continue;
+    amount+=n;
+    stroke.count++;
+    lastDot=dot;
+    if(special){session.precision++;precise=true}
+    if(!frenzy())charge=min(10,charge+(special?3:1));
+    burstAt(dot,true,special);
+  }
+  if(!amount){
+    if(miss){
+      charge=0;
+      react(0,true);
+      beep(false);
+      burstAt(point,false,false);
+      say(dialogue[p].miss,true,true,true);
+    }else say(G(2)===0&&!donor?'库存空了！剩下的只能靠想象。':'这一颗已经打卡了，换个位置吧。');
+    feedback(miss?'点偏了':!donor&&!G(2)?'库存用完':'已处理',point,true);
+  }else{
+    if(donor)session.pluck=max(session.pluck,stroke.count);
+    else session.brush=max(session.brush,stroke.count);
+    const combo=G(5);
+    const note=scaleNotes[min(11,max(0,combo-1))];
+    if(donor)playNotes([note*.68,note],.028,.042,'triangle');
+    else playNotes([note*1.18],0,.023);
+    if(precise)playNotes([988,1319],.052,.023);
+    react(combo>=4?5:4);
+    const caption=precise?'精准 ':donor&&stroke.count>1?'连拔 ':!donor&&stroke.count>=3?'连种 '+stroke.count+' · ':'';
+    feedback(caption+'+'+amount,lastDot);
+    if(charge>=10){
+      charge=0;
+      session.bursts++;
+      frenzyEnd=performance.now()+4000;
+      announce('慢动作！倒计时减半');
+      playNotes([523,659,784,1046],.065);
+      say(frenzyLines[p],true,true);
+    }else if(stroke.count>=5&&stroke.count-amount<5){
+      say((donor?yankLines:brushLines)[p],true);
+    }else if(Math.floor(combo/5)>Math.floor(previousCombo/5)){
+      say(dialogue[p].combo,true);
+    }else if(precise)say('这颗毛囊，带着奖金来报到了！');
+    if(donor&&G(3)>=G(15)&&G(3)-amount<G(15)){
+      announce('够了！可以开始植发');
+      say('够数了！留点给后脑勺过冬吧。',true,true);
+      $('advance').classList.add('ready');
+    }
+    updateChallenge();
+  }
+  if(!donor&&(!G(2)||G(4)>=G(15))){
+    finishAt=performance.now()+1050;
+    announce(G(4)>=G(15)?'大功告成！':'库存用完，照镜子！');
+    clearAim();
+  }
+  renderGame();
+}
+
+// Draw the instrument in the model's coordinates. The targets and the line
+// use the same projected points, even when the patient moves.
+function drawInstrument(view,now,ctx){
+  const stroke=aim, point=stroke?.point||hoverPoint;
+  const donor=phase()===1;
+  ctx.save();
+  ctx.lineCap='round';
+  ctx.lineJoin='round';
+  for(const spark of view.sparks){
+    const life=(now-spark.time)/410;
+    if(life<0||life>1)continue;
+    ctx.globalAlpha=1-life;
+    ctx.strokeStyle=spark.color;
+    ctx.lineWidth=2.7;
+    ctx.beginPath();
+    ctx.moveTo(spark.x+spark.dx*life,spark.y+spark.dy*life+life*life*16);
+    ctx.lineTo(spark.x+spark.dx*(life+.16),spark.y+spark.dy*(life+.16)+life*life*16);
+    ctx.stroke();
+  }
+  view.sparks=view.sparks.filter(spark=>now-spark.time<410);
+  ctx.globalAlpha=1;
+  if(stroke?.chain.length){
+    const points=view.dots.filter(dot=>stroke.chain.includes(dot.i));
+    const byIndex=new Map(points.map(dot=>[dot.i,dot]));
+    ctx.beginPath();
+    for(const i of stroke.chain){
+      const dot=byIndex.get(i);
+      if(dot)ctx.lineTo(dot.x,dot.y);
+    }
+    ctx.lineWidth=4;
+    ctx.strokeStyle='#54ffd5';
+    ctx.stroke();
+    for(const dot of points){
+      ctx.beginPath();
+      ctx.arc(dot.x,dot.y,5.2,0,PI*2);
+      ctx.fillStyle='#5affcf';
+      ctx.fill();
+      ctx.lineWidth=1.4;
+      ctx.strokeStyle='#17395c';
+      ctx.stroke();
+    }
+  }
+  if(point){
+    const {x,y}=point;
+    ctx.translate(x,y);
+    const ring=frenzy(now)?'#ffdf55':'#72ffdb';
+    ctx.beginPath();
+    ctx.arc(0,0,stroke?9:12,0,2*PI);
+    ctx.strokeStyle=ring;
+    ctx.lineWidth=1.8;
+    ctx.stroke();
+    ctx.rotate(.68);
+    const gap=stroke?2:6;
+    for(const side of donor?[-1,1]:[0]){
+      ctx.beginPath();
+      ctx.moveTo(side*gap,-5);
+      ctx.lineTo(side*5,-26);
+      ctx.lineTo(0,-52);
+      ctx.strokeStyle='#171536';
+      ctx.lineWidth=donor?6:8;
+      ctx.stroke();
+      ctx.strokeStyle=donor?'#eeffff':ring;
+      ctx.lineWidth=donor?3:5;
+      ctx.stroke();
+    }
+    ctx.beginPath();
+    ctx.moveTo(0,-28);
+    ctx.lineTo(0,-52);
+    ctx.strokeStyle=donor?'#ffb44a':'#8354ed';
+    ctx.lineWidth=donor?6:11;
+    ctx.stroke();
+    ctx.rotate(-.68);
+    if(stroke&&donor&&stroke.chain.length){
+      ctx.fillStyle='#151229';
+      ctx.fillRect(7,-56,44,18);
+      ctx.fillStyle=ring;
+      ctx.font='bold 13px system-ui';
+      ctx.fillText(stroke.chain.length+'/'+stroke.limit,13,-42);
+    }
+  }
+  ctx.restore();
+}
+function clearAim(){
+  aim=null;
+  hoverPoint=null;
+}
+function canvasPoint(e){
+  const rect=actors.get('play').studio.ctx.canvas.getBoundingClientRect();
+  return {x:(e.clientX-rect.left)*400/rect.width,y:(e.clientY-rect.top)*360/rect.height};
+}
+function nearest(point,radius,unused=false){
+  let closest=null;
+  for(const dot of actors.get('play').dots){
+    const d=Math.hypot(point.x-dot.x,point.y-dot.y);
+    if(d>=radius||unused&&w.used(dot.i))continue;
+    closest=dot;
+    radius=d;
+  }
+  return closest;
+}
+function moveStroke(e){
+  const stroke=aim;
+  if(!stroke||e.pointerId!==stroke.pointer)return;
+  const end=canvasPoint(e), start=stroke.point;
+  stroke.point=end;
+  if(!stroke.dragging&&Math.hypot(end.x-stroke.start.x,end.y-stroke.start.y)<5)return;
+  const donor=stroke.phase===1;
+  if(!donor&&stroke.tool!==0)return;
+  const from=stroke.dragging?start:stroke.start;
+  stroke.dragging=true;
+  const dx=end.x-from.x, dy=end.y-from.y;
+  const samples=min(160,Math.ceil(Math.hypot(dx,dy)/3));
+  const hits=[];
+  for(let i=0;i<=samples&&samples>0;i++){
+    if(donor&&stroke.chain.length>=stroke.limit)break;
+    const point={x:from.x+dx*i/samples,y:from.y+dy*i/samples};
+    const dot=nearest(point,!donor&&frenzy()?8.5:5.6,true);
+    if(!dot||stroke.seen.has(dot.i))continue;
+    stroke.seen.add(dot.i);
+    if(donor)stroke.chain.push(dot.i);
+    else hits.push(dot);
+  }
+  if(donor&&stroke.chain.length>stroke.noted){
+    stroke.noted=stroke.chain.length;
+    playNotes([scaleNotes[stroke.noted-1]],0,.018);
+  }
+  if(hits.length)processSites(hits,end,stroke);
 }
 app.addEventListener('pointerdown',e=>{
-  if(screen!=='game'||aim||e.button!==0||!e.target.closest('#drawing canvas'))return;
-  const arena=$('arena'),marker=document.createElement('span');
-  marker.className='aim-mark';
-  marker.textContent='+';
-  arena.append(marker);
-  aim={arena,marker,pointer:e.pointerId,phase:phase()};
-  arena.setPointerCapture(e.pointerId);
-  moveAim(e);
+  if(screen!=='game'||aim||finishAt||e.button!==0||!e.target.closest('#drawing canvas'))return;
+  const start=canvasPoint(e);
+  aim={pointer:e.pointerId,phase:phase(),point:start,start,chain:[],seen:new Set(),limit:strokeLimit(),tool:G(12),count:0,noted:0};
+  $('arena').setPointerCapture(e.pointerId);
 });
-app.addEventListener('pointermove',moveAim);
+app.addEventListener('pointermove',e=>{
+  if(screen!=='game'||finishAt)return;
+  if(aim)moveStroke(e);
+  else hoverPoint=e.pointerType==='mouse'&&e.target.closest('#drawing canvas')?canvasPoint(e):null;
+});
+app.addEventListener('pointerleave',()=>{hoverPoint=null});
 app.addEventListener('pointercancel',e=>{if(aim?.pointer===e.pointerId)clearAim()});
 app.addEventListener('lostpointercapture',e=>{if(aim?.pointer===e.pointerId)clearAim()});
 app.addEventListener('pointerup',e=>{
-  if(aim?.pointer!==e.pointerId)return;
-  const old=aim.phase;
+  if(aim?.pointer!==e.pointerId||screen!=='game'||aim.phase!==phase())return;
+  moveStroke(e);
+  if(!aim)return;
+  const stroke=aim;
   clearAim();
-  if(screen!=='game'||old!==phase())return;
-  const canvas=$('drawing').querySelector('canvas');
-  const rect=canvas.getBoundingClientRect();
-  const x=400*(e.clientX-rect.left)/rect.width;
-  const y=360*(e.clientY-rect.top)/rect.height;
-  if(x<0||x>400||y<0||y>360)return;
-  let index=-1,dist=11;
-  for(const dot of actors.get('play').dots){
-    const d=Math.hypot(x-dot.x,y-dot.y);
-    if(d<dist){dist=d;index=dot.i}
-  }
-
-
-
-
-
-
-
-
-
-
-
-
-
-  const precise=index===G(7),n=w.click(index);
-  const arena=$('arena'),box=arena.getBoundingClientRect(),pop=document.createElement('span');
-  pop.className='pop';
-  if(n>0){
-    beep();
-    react(G(5)>=4?5:4);
-    pop.textContent=precise?'精准 +'+n:'+'+n;
-    if(G(5)>0&&G(5)%4===0)say(dialogue[p].combo,true,true);
-    else if(precise)say('漂亮！这颗毛囊自带入职礼包。');
-  }else if(n<0){
-    beep(false);
-    react(0,true);
-    pop.classList.add('miss');
-    pop.textContent='点偏了';
-    say(dialogue[p].miss,true,false,true);
+  const point=stroke.point;
+  if(stroke.count||point.x<0||point.x>400||point.y<0||point.y>360)return;
+  if(stroke.chain.length){
+    const dots=actors.get('play').dots;
+    processSites(stroke.chain.map(i=>dots.find(dot=>dot.i===i)),point,stroke);
   }else{
-    pop.textContent=old===2&&G(2)===0?'库存用完':'已处理';
-    say(old===2&&G(2)===0?'毛囊下班了。剩下的交给镜子评审。':'这颗毛囊已经签到了，旁边还有空位。');
-  }
-  pop.style.left=Math.max(4,Math.min(box.width-85,e.clientX-box.left))+'px';
-  pop.style.top=Math.max(4,Math.min(box.height-24,e.clientY-box.top))+'px';
-  arena.append(pop);
-  setTimeout(()=>pop.remove(),600);
-  renderGame();
-  if(old===2&&(G(4)===G(15)||G(2)===0)){
-    setTimeout(()=>{if(screen==='game'&&phase()===2&&(G(4)===G(15)||G(2)===0))nextPhase()},850);
+    const target=nearest(point,11)||{...point,i:-1};
+    processSites([target],point,stroke);
   }
 });
-function showResult(){clearAim();screen='result';cancelAnimationFrame(frame);let score=w.metric(5),m=w.emotion(),rank=score>=95?'SS':score>=85?'S':score>=75?'A':score>=60?'B':'C';if(!resultSaved){resultSaved=true;record.push({name,patient:patients[p].name,score,combo:G(6),bonus:G(16)});record=record.slice(-100);try{localStorage.setItem('hairwego_trial_v1',JSON.stringify(record))}catch(e){}}let progress=Array.from({length:5},(_,i)=>w.count(i)/w.cap(i));let achievement=G(4)===0?'一毛不拔':G(4)===G(15)&&w.metric(1)===100?'神之双手':(progress[0]+progress[3]>1.2&&progress[1]+progress[4]===0||progress[1]+progress[4]>1.2&&progress[0]+progress[3]===0)?'阴阳头大师':G(6)>=30?'毛囊机关枪':score===100?'毛囊之神':'';app.innerHTML=`<section class="card"><div class="eyebrow">SURGERY COMPLETE</div><h1>手术结束！</h1><div class="resultgrid"><div><div class="compare"><div class="portrait">${portrait({mood:2,id:'before'})}<b>BEFORE · 术前</b></div><div class="portrait">${portrait({mood:m,progress,id:'after'})}<b>AFTER · 术后</b></div></div><div class="quote" style="margin-top:12px">${['😡','😭','😕','😊','😆','🤩'][m]} ${moods[m]}：「${dialogue[p].end[m>=4?0:1]}」</div></div><div><div class="eyebrow">PATIENT SATISFACTION</div><div class="bigscore">${score}<span style="font-size:24px;letter-spacing:0"> /100</span></div><span class="rank">${rank} RANK</span>${['植发完成度 · 35%','操作准确度 · 20%','区域均匀度 · 15%','患者需求 · 20%','供发区状态 · 10%'].map((n,i)=>`<div class="metric"><span>${n}</span><span>${w.metric(i)}%</span></div><div class="bar"><div class="fill" style="width:${w.metric(i)}%"></div></div>`).join('')}<p class="muted">提取 ${G(3)} · 移植 ${G(4)} · 剩余 ${G(2)} · 最高连击 ×${G(6)}</p>${achievement?`<p class="pill">🏆 解锁：${achievement}</p>`:''}</div></div><div class="actions" style="margin-top:18px"><button class="primary" onclick="begin()">再挑战一次</button><button onclick="setup()">选择其他患者</button></div></section><section class="card"><h2>本机排行榜</h2>${board()}</section>`;bindCast();window.scrollTo(0,0);}
+
+function showResult(){clearAim();screen='result';cancelAnimationFrame(frame);let score=w.metric(5),m=w.emotion(),rank=score>=95?'SS':score>=85?'S':score>=75?'A':score>=60?'B':'C';if(!resultSaved){resultSaved=true;record.push({name,patient:patients[p].name,score,combo:G(6),bonus:G(16)});record=record.slice(-100);try{localStorage.setItem('hairwego_trial_v1',JSON.stringify(record))}catch(e){}}let progress=Array.from({length:5},(_,i)=>w.count(i)/w.cap(i));let achievement=G(4)===0?'一毛不拔':G(4)===G(15)&&w.metric(1)===100?'神之双手':(progress[0]+progress[3]>1.2&&progress[1]+progress[4]===0||progress[1]+progress[4]>1.2&&progress[0]+progress[3]===0)?'阴阳头大师':G(6)>=30?'毛囊机关枪':score===100?'毛囊之神':'';app.innerHTML=`<section class="card"><div class="eyebrow">SURGERY COMPLETE</div><h1>手术结束！</h1>
+<div class="round"><b>${session.earned?'★ '+challenges[p][0]:'挑战 · '+challenges[p][1]}</b>
+<span>一划最多拔 ${session.pluck} 颗</span><span>一笔最多种 ${session.brush} 颗</span>
+<span>精准 ${session.precision} 次</span><span>慢动作 ${session.bursts} 次</span></div><div class="resultgrid"><div><div class="compare"><div class="portrait">${portrait({mood:2,id:'before'})}<b>BEFORE · 术前</b></div><div class="portrait">${portrait({mood:m,progress,id:'after'})}<b>AFTER · 术后</b></div></div><div class="quote" style="margin-top:12px">${['😡','😭','😕','😊','😆','🤩'][m]} ${moods[m]}：「${dialogue[p].end[m>=4?0:1]}」</div></div><div><div class="eyebrow">PATIENT SATISFACTION</div><div class="bigscore">${score}<span style="font-size:24px;letter-spacing:0"> /100</span></div><span class="rank">${rank} RANK</span>${['植发完成度 · 35%','操作准确度 · 20%','区域均匀度 · 15%','患者需求 · 20%','供发区状态 · 10%'].map((n,i)=>`<div class="metric"><span>${n}</span><span>${w.metric(i)}%</span></div><div class="bar"><div class="fill" style="width:${w.metric(i)}%"></div></div>`).join('')}<p class="muted">提取 ${G(3)} · 移植 ${G(4)} · 剩余 ${G(2)} · 最高连击 ×${G(6)}</p>${achievement?`<p class="pill">🏆 解锁：${achievement}</p>`:''}</div></div><div class="actions" style="margin-top:18px"><button class="primary" onclick="begin()">再挑战一次</button><button onclick="setup()">选择其他患者</button></div></section><section class="card"><h2>本机排行榜</h2>${board()}</section>`;bindCast();window.scrollTo(0,0);}
 (()=>{try{const bytes=Uint8Array.from(atob(wasmBase64),x=>x.charCodeAt(0));w=new WebAssembly.Instance(new WebAssembly.Module(bytes),{}).exports;$('engine').textContent='● C++ / WASM 已启用';setup()}catch(e){$('engine').textContent='核心载入失败';app.innerHTML='<section class="card"><h2>无法启动 C++ 核心</h2><p>请使用支持 WebAssembly 的现代浏览器，或通过 GitHub Pages / 本地 HTTP 服务打开此文件。</p></section>';console.error(e)}})();
 </script></body></html>
