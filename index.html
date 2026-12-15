@@ -84,7 +84,16 @@ try{record=JSON.parse(localStorage.getItem('hairwego_trial_v1')||'[]');if(!Array
 const esc=x=>String(x).replace(/[&<>"']/g,a=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[a]));
 const G=k=>w.get(k), phase=()=>G(0);function beep(good=true){if(!sound)return;try{audio ||= new (window.AudioContext||window.webkitAudioContext)();audio.resume();let o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.setValueAtTime(good?540:170,audio.currentTime);o.frequency.exponentialRampToValueAtTime(good?800:110,audio.currentTime+.07);g.gain.setValueAtTime(.045,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.09);o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+.1)}catch(e){}}
 // Logical screen coordinates of the implant and extraction sites.
-const front=Array.from({length:90},(_,i)=>{let z=Math.floor(i/18),j=i%18;let bases=[[118,74],[252,74],[169,53],[110,130],[204,130]];let [x,y]=bases[z];return {x:x+(j% (z<3?3:6))*(z<3?15:14),y:y+Math.floor(j/(z<3?3:6))*(z<3?9:11)}});
+const front=Array.from({length:90},(_,i)=>{
+  const region=Math.floor(i/18), cell=i%18;
+  const columns=region<3?3:6;
+  const row=Math.floor(cell/columns);
+  const x=[131,239,185,120,208][region]+(cell%columns)*(region<3?15:14);
+  const startY=region===2?65:region<2?91:143;
+  const y=startY+row*(region<2?8.2:10);
+  const z=102*Math.sqrt(Math.max(0,1-((x-200)/113)**2-((y-174)/124)**2));
+  return {x,y,z};
+});
 const back=Array.from({length:100},(_,i)=>({x:106+(i%10)*21,y:153+Math.floor(i/10)*10}));
 // The cast is built out of solid ellipsoids. An orthographic depth buffer
 // resolves their intersections so the same model works from either side.
@@ -409,8 +418,8 @@ function act(view, now) {
   if(live&&!donor){
     for(let i=0;i<front.length;i++){
       if(i%18>=w.cap(Math.floor(i/18))||!w.used(i))continue;
-      const {x,y}=front[i];
-      ball(x-200,y-4,97,2.6,8,3,hair,.33);
+      const {x,y,z}=front[i];
+      ball(x-200,y-4,z+5,2.6,8,3,hair,.33);
     }
   }
   studio.finish();
@@ -428,8 +437,8 @@ function act(view, now) {
     for(let i=0;i<points.length;i++){
       const region=Math.floor(i/18);
       if(!donor&&i%18>=w.cap(region))continue;
-      const {x,y}=points[i];
-      const [px,py]=project(donor?200-x:x-200,y,donor?-96:85);
+      const {x,y,z}=points[i];
+      const [px,py]=project(donor?200-x:x-200,y,donor?-96:z);
       view.dots.push({x:px,y:py,i});
       const used=w.used(i),focus=!used&&i===target;
       const color=G(8)?'#ffca37':'#54ffa4';
@@ -579,7 +588,14 @@ function setup(){
   bindCast();
 }
 
-function pick(i){p=i;s=patients[i].style;c=patients[i].color;setup()}function pickStyle(i){s=i;setup()}function pickColor(i){c=i;setup()}function nameChanged(v){name=v}function toggleSound(){sound=!sound;if($('sound'))$('sound').textContent='音效 '+(sound?'开':'关');if(sound)beep()}
+function pick(i){
+  p=i;
+  s=patients[i].style;
+  c=patients[i].color;
+  setup();
+}
+function pickStyle(i){s=i;setup()}
+function pickColor(i){c=i;setup()}function nameChanged(v){name=v}function toggleSound(){sound=!sound;if($('sound'))$('sound').textContent='音效 '+(sound?'开':'关');if(sound)beep()}
 const dialogue=[
  {start:'医生，明天结婚，能不能把聚光灯调暗一点？',miss:['那是我的耳朵！明天还要用它听誓词。','医生，我刚刚差点把「我愿意」喊出来。'],combo:['这手速够快！我婚礼抢红包可以请你当伴郎吗？','再来几根，结婚照还能拍正面！'],end:['我明天可以叫摄影师开闪光灯了！','我明天是去结婚，还是去主持音乐祭？']},
  {start:'给头顶做个季度规划吧，它已经连续亏损三年了。',miss:['这一针偏了，请在项目群里说明一下。','那是眉毛组，头顶项目在上面。'],combo:['进度不错，我建议给这排毛囊发年终奖。','左边已经上线，右边催我开进度会。'],end:['发际线终于达标，今天全员准时下班。','我得开个会，讨论左右两边为什么长得像两个部门。']},
@@ -622,7 +638,7 @@ function react(mood,miss=false){
 }
 function begin(){if(!w)return;name=name.trim()||'玩家';w.start(p,s,c,Date.now()>>>0);screen='game';lastPhase=0;last=0;resultSaved=false;statusText='准备好了吗？';beep();renderGame(true);frame=requestAnimationFrame(loop)}
 const eventText=['','阿嚏！患者头部晃动！','患者睡着了，目标移动变慢。','幸运事件！','嗝！精准目标重新排列。'];
-function renderGame(rebuild=false){let ph=phase();if(ph===3){showResult();return}let donor=ph===1;if(rebuild||lastPhase!==ph){lastPhase=ph;clearAim();eventSeen=0;warned=false;reaction=null;say(donor?dialogue[p].start:'镜子先收起来，左边还在施工，右边已经在试营业。',donor,true);statusText=donor?'医生，别把我剩下的头发全拔光！':'毛囊库存已就绪，开始造型吧！';app.innerHTML=`<div class="stagegrid"><section class="card"><div class="eyebrow">STAGE ${donor?'01 / EXTRACTION':'02 / IMPLANTATION'}</div><h2>${donor?'毛囊提取 · 后脑勺':'植发手术 · 正面'}</h2><div class="stats"><div class="stat timer"><small>倒计时</small><b id="time"></b></div><div class="stat"><small>毛囊库存</small><b id="stock"></b></div><div class="stat"><small>${donor?'已提取':'植发进度'}</small><b id="quantity"></b></div><div class="stat"><small>COMBO</small><b id="combo"></b></div></div><div class="bar"><div id="timebar" class="fill"></div></div><div class="arena" id="arena"><div id="drawing">${portrait({id:'play'})}</div>${donor?'<div class="mirror">'+portrait({id:'mirror'})+'</div>':''}<div class="event hide" id="event"></div></div><div class="legend"><i style="background:#fbe4bc;border:1px solid #b09b70"></i>普通 +1 <i style="background:#80e4aa"></i>移动精准点 +2 <i style="background:#ffcf45"></i>金色 +3 · 可按住拖动瞄准，松手操作</div><div class="quote clinic-talk" id="quote" role="status"><strong id="speaker"></strong><span id="speech"></span></div><div class="actions" style="margin-top:12px"><button class="primary" onclick="nextPhase()">${donor?'结束提取，开始植发 →':'完成手术，查看成果 →'}</button><button class="small" onclick="leave()">返回首页</button></div></section><aside class="side"><section class="card"><h3>${donor?'提取目标':'植发工具'}</h3><div id="tools"></div></section><section class="card"><h3>${donor?'供发区状态':'区域进度'}</h3><div id="regions"></div><p class="note" id="detail"></p></section></aside></div>`;bindCast();}
+function renderGame(rebuild=false){let ph=phase();if(ph===3){showResult();return}let donor=ph===1;if(rebuild||lastPhase!==ph){lastPhase=ph;clearAim();eventSeen=0;warned=false;reaction=null;say(donor?dialogue[p].start:'镜子先收起来，左边还在施工，右边已经在试营业。',donor,true);statusText=donor?'医生，别把我剩下的头发全拔光！':'毛囊库存已就绪，开始造型吧！';app.innerHTML=`<div class="stagegrid"><section class="card"><div class="eyebrow">STAGE ${donor?'01 / EXTRACTION':'02 / IMPLANTATION'}</div><h2>${donor?'毛囊提取 · 后脑勺':'植发手术 · 正面'}</h2><div class="stats"><div class="stat timer"><small>倒计时</small><b id="time"></b></div><div class="stat"><small>毛囊库存</small><b id="stock"></b></div><div class="stat"><small>${donor?'已提取':'植发进度'}</small><b id="quantity"></b></div><div class="stat"><small>COMBO</small><b id="combo"></b></div></div><div class="bar"><div id="timebar" class="fill"></div></div><div class="arena" id="arena"><div id="drawing">${portrait({id:'play'})}</div>${donor?'<div class="mirror">'+portrait({id:'mirror'})+'</div>':''}<div class="event hide" id="event"></div></div><div class="legend"><i style="background:#fbe4bc;border:1px solid #b09b70"></i>普通 +1 <i style="background:#80e4aa"></i>移动精准点 +2 <i style="background:#ffcf45"></i>金色 +3 · 可按住拖动瞄准，松手操作</div><div class="quote clinic-talk" id="quote" role="status"><strong id="speaker"></strong><span id="speech"></span></div><div class="actions" style="margin-top:12px"><button class="primary" onclick="nextPhase()">${donor?'结束提取，开始植发 →':'完成手术，查看成果 →'}</button><button class="small" onclick="leave()">返回首页</button></div></section><aside class="side"><section class="card"><h3>${donor?'提取目标':'植发工具'}</h3><div id="tools"></div></section><section class="card"><h3>${donor?'供发区状态':'区域进度'}</h3><div id="regions"></div><p class="note" id="detail"></p></section></aside></div>`;bindCast();window.scrollTo(0,0);}
 $('time').textContent=(G(1)/1000).toFixed(1)+'s';$('stock').textContent=G(2);$('quantity').textContent=donor?G(3):G(4)+'/'+G(15);$('combo').textContent='×'+G(5);$('timebar').style.width=100*G(1)/(donor?20000:60000)+'%';const event=G(13);
 if(event!==eventSeen){
   eventSeen=event;
@@ -730,6 +746,6 @@ app.addEventListener('pointerup',e=>{
     setTimeout(()=>{if(screen==='game'&&phase()===2&&(G(4)===G(15)||G(2)===0))nextPhase()},850);
   }
 });
-function showResult(){clearAim();screen='result';cancelAnimationFrame(frame);let score=w.metric(5),m=w.emotion(),rank=score>=95?'SS':score>=85?'S':score>=75?'A':score>=60?'B':'C';if(!resultSaved){resultSaved=true;record.push({name,patient:patients[p].name,score,combo:G(6),bonus:G(16)});record=record.slice(-100);try{localStorage.setItem('hairwego_trial_v1',JSON.stringify(record))}catch(e){}}let progress=Array.from({length:5},(_,i)=>w.count(i)/w.cap(i));let achievement=G(4)===0?'一毛不拔':G(4)===G(15)&&w.metric(1)===100?'神之双手':(progress[0]+progress[3]>1.2&&progress[1]+progress[4]===0||progress[1]+progress[4]>1.2&&progress[0]+progress[3]===0)?'阴阳头大师':G(6)>=30?'毛囊机关枪':score===100?'毛囊之神':'';app.innerHTML=`<section class="card"><div class="eyebrow">SURGERY COMPLETE</div><h1>手术结束！</h1><div class="resultgrid"><div><div class="compare"><div class="portrait">${portrait({mood:2,id:'before'})}<b>BEFORE · 术前</b></div><div class="portrait">${portrait({mood:m,progress,id:'after'})}<b>AFTER · 术后</b></div></div><div class="quote" style="margin-top:12px">${['😡','😭','😕','😊','😆','🤩'][m]} ${moods[m]}：「${dialogue[p].end[m>=4?0:1]}」</div></div><div><div class="eyebrow">PATIENT SATISFACTION</div><div class="bigscore">${score}<span style="font-size:24px;letter-spacing:0"> /100</span></div><span class="rank">${rank} RANK</span>${['植发完成度 · 35%','操作准确度 · 20%','区域均匀度 · 15%','患者需求 · 20%','供发区状态 · 10%'].map((n,i)=>`<div class="metric"><span>${n}</span><span>${w.metric(i)}%</span></div><div class="bar"><div class="fill" style="width:${w.metric(i)}%"></div></div>`).join('')}<p class="muted">提取 ${G(3)} · 移植 ${G(4)} · 剩余 ${G(2)} · 最高连击 ×${G(6)}</p>${achievement?`<p class="pill">🏆 解锁：${achievement}</p>`:''}</div></div><div class="actions" style="margin-top:18px"><button class="primary" onclick="begin()">再挑战一次</button><button onclick="setup()">选择其他患者</button></div></section><section class="card"><h2>本机排行榜</h2>${board()}</section>`;bindCast();}
+function showResult(){clearAim();screen='result';cancelAnimationFrame(frame);let score=w.metric(5),m=w.emotion(),rank=score>=95?'SS':score>=85?'S':score>=75?'A':score>=60?'B':'C';if(!resultSaved){resultSaved=true;record.push({name,patient:patients[p].name,score,combo:G(6),bonus:G(16)});record=record.slice(-100);try{localStorage.setItem('hairwego_trial_v1',JSON.stringify(record))}catch(e){}}let progress=Array.from({length:5},(_,i)=>w.count(i)/w.cap(i));let achievement=G(4)===0?'一毛不拔':G(4)===G(15)&&w.metric(1)===100?'神之双手':(progress[0]+progress[3]>1.2&&progress[1]+progress[4]===0||progress[1]+progress[4]>1.2&&progress[0]+progress[3]===0)?'阴阳头大师':G(6)>=30?'毛囊机关枪':score===100?'毛囊之神':'';app.innerHTML=`<section class="card"><div class="eyebrow">SURGERY COMPLETE</div><h1>手术结束！</h1><div class="resultgrid"><div><div class="compare"><div class="portrait">${portrait({mood:2,id:'before'})}<b>BEFORE · 术前</b></div><div class="portrait">${portrait({mood:m,progress,id:'after'})}<b>AFTER · 术后</b></div></div><div class="quote" style="margin-top:12px">${['😡','😭','😕','😊','😆','🤩'][m]} ${moods[m]}：「${dialogue[p].end[m>=4?0:1]}」</div></div><div><div class="eyebrow">PATIENT SATISFACTION</div><div class="bigscore">${score}<span style="font-size:24px;letter-spacing:0"> /100</span></div><span class="rank">${rank} RANK</span>${['植发完成度 · 35%','操作准确度 · 20%','区域均匀度 · 15%','患者需求 · 20%','供发区状态 · 10%'].map((n,i)=>`<div class="metric"><span>${n}</span><span>${w.metric(i)}%</span></div><div class="bar"><div class="fill" style="width:${w.metric(i)}%"></div></div>`).join('')}<p class="muted">提取 ${G(3)} · 移植 ${G(4)} · 剩余 ${G(2)} · 最高连击 ×${G(6)}</p>${achievement?`<p class="pill">🏆 解锁：${achievement}</p>`:''}</div></div><div class="actions" style="margin-top:18px"><button class="primary" onclick="begin()">再挑战一次</button><button onclick="setup()">选择其他患者</button></div></section><section class="card"><h2>本机排行榜</h2>${board()}</section>`;bindCast();window.scrollTo(0,0);}
 (()=>{try{const bytes=Uint8Array.from(atob(wasmBase64),x=>x.charCodeAt(0));w=new WebAssembly.Instance(new WebAssembly.Module(bytes),{}).exports;$('engine').textContent='● C++ / WASM 已启用';setup()}catch(e){$('engine').textContent='核心载入失败';app.innerHTML='<section class="card"><h2>无法启动 C++ 核心</h2><p>请使用支持 WebAssembly 的现代浏览器，或通过 GitHub Pages / 本地 HTTP 服务打开此文件。</p></section>';console.error(e)}})();
 </script></body></html>
