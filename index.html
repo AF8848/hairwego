@@ -1,19 +1,73 @@
 <!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Hair We Go! | 植发大师</title><style>
 *{box-sizing:border-box} :root{--ink:#292b39;--paper:#fff9e9;--mint:#b5e9ce;--orange:#ffb64a;--pink:#f5a7b7;--line:#35333d} body{margin:0;background:#f6dfb3;color:var(--ink);font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif;min-height:100vh;background-image:radial-gradient(#d6b98a 1px,transparent 1px);background-size:19px 19px} button,input{font:inherit}button{cursor:pointer;border:2px solid var(--line);border-radius:12px;background:#fff9e9;color:var(--ink);padding:10px 15px;font-weight:800;box-shadow:0 3px 0 var(--line);touch-action:manipulation}button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--line)}button:disabled{opacity:.45;cursor:default;box-shadow:none}button.primary{background:var(--orange)}button.active{background:var(--mint);outline:2px solid #fff;outline-offset:-5px}button.small{font-size:12px;padding:7px 10px}.wrap{max-width:1040px;margin:auto;padding:18px 16px 40px}header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:17px} .brand{font-size:clamp(25px,5vw,43px);font-weight:1000;letter-spacing:-2px;line-height:1;text-shadow:2px 2px #fff3d0;transform:rotate(-2deg)} .brand b{color:#b94350} .stamp{font-size:11px;font-weight:900;letter-spacing:1px;border:2px solid var(--line);background:var(--mint);border-radius:99px;padding:6px 9px;white-space:nowrap} .card{border:2px solid var(--line);border-radius:20px;background:var(--paper);box-shadow:4px 5px 0 var(--line);padding:18px;margin-bottom:18px} .eyebrow{font-size:11px;letter-spacing:2px;font-weight:900;color:#8b5f49}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,5vw,48px);line-height:1.15;margin:6px 0 10px}h2{font-size:22px;margin:3px 0 12px}h3{font-size:17px}.muted{font-size:13px;color:#71665a;line-height:1.6}.intro{display:grid;grid-template-columns:1fr 280px;align-items:center;gap:10px;background:#fff0c8}.hero{max-height:230px;width:100%}.pill{display:inline-block;background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:3px 9px;font-size:12px;font-weight:800;margin:8px 3px 0 0} .patientgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.patient{display:block;text-align:left;padding:9px;background:#fff;min-width:0}.patient svg{width:100%;height:116px;display:block;background:#f5e7cb;border-radius:8px}.patient strong{display:block;font-size:15px;margin-top:6px}.patient span{font-size:11px;color:#685e52}.setup{display:grid;grid-template-columns:1fr 1fr;gap:15px}.styles,.colors,.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.colors button{width:38px;height:38px;padding:0;border-radius:50%;font-size:20px;text-shadow:0 1px #000;color:white}.preview{background:#e9f3dd;border-radius:12px;border:2px dashed #a0b29d;display:grid;grid-template-columns:110px 1fr;align-items:center;padding:8px;margin:10px 0}.preview svg{width:110px}.input{width:100%;border:2px solid var(--line);border-radius:10px;padding:11px;margin:8px 0;background:white}.quote{border:2px solid var(--line);background:#fff;padding:11px 14px;border-radius:12px;font-weight:800;line-height:1.45;font-size:14px;min-height:44px}.stagegrid{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:15px;align-items:start}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:12px 0}.stat{border:1.5px solid var(--line);border-radius:10px;padding:7px;background:white;min-width:0}.stat small{display:block;font-size:10px;color:#77685a;white-space:nowrap}.stat b{display:block;font-size:clamp(19px,4vw,30px);line-height:1.15;font-variant-numeric:tabular-nums}.stat.timer{background:#ffd787}.bar{height:9px;background:#e8d8bd;border:1.5px solid var(--line);border-radius:30px;overflow:hidden;margin:6px 0 12px}.fill{height:100%;background:#63b889;transition:width .12s}.arena{position:relative;background:#e2f1de;border:2px solid var(--line);border-radius:15px;overflow:hidden;touch-action:manipulation}.arena svg{display:block;width:100%;max-height:470px;user-select:none;touch-action:none}.arena svg [data-i]{cursor:crosshair}.event{position:absolute;left:8px;top:8px;background:#ffd875;border:2px solid var(--line);border-radius:8px;padding:5px 9px;font-size:12px;font-weight:900;pointer-events:none}.legend{font-size:12px;color:#655d54;margin:8px 0;line-height:1.6}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 3px 0 8px}.tool{display:block;width:100%;margin:8px 0;text-align:left;font-size:13px}.tool small{display:block;font-weight:500;font-size:11px}.side .card{padding:12px;box-shadow:2px 3px 0 var(--line)}.zone{display:grid;grid-template-columns:63px 1fr 35px;align-items:center;gap:4px;font-size:11px;margin:7px 0}.zone .bar{margin:0;height:8px}.flash{animation:shake .18s alternate infinite}@keyframes shake{from{transform:translateX(-4px)}to{transform:translateX(4px)}}.compare{display:grid;grid-template-columns:1fr 1fr;gap:9px}.portrait{background:#e4edda;border:2px solid var(--line);border-radius:13px;text-align:center;padding:6px;overflow:hidden}.portrait svg{width:100%;max-height:265px;display:block}.portrait b{font-size:12px;letter-spacing:1px}.resultgrid{display:grid;grid-template-columns:1.15fr 1fr;gap:15px}.bigscore{font-size:66px;font-weight:1000;line-height:1;letter-spacing:-4px}.rank{display:inline-block;border:2px solid var(--line);background:#ffd475;border-radius:10px;font-size:22px;padding:4px 12px;font-weight:900}.metric{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-top:9px}.table{width:100%;border-collapse:collapse;font-size:13px}.table th,.table td{padding:8px 5px;border-bottom:1px solid #d8cbb6;text-align:left}.table th{font-size:11px;color:#806a56}footer{text-align:center;font-size:11px;line-height:1.6;color:#716453;margin-top:18px}.hide{display:none!important}.note{font-size:11px;color:#735b48;margin-top:12px;line-height:1.5}.tag{font-weight:900;color:#9d354c}.pop{position:absolute;pointer-events:none;font-weight:1000;font-size:23px;color:#167b53;text-shadow:1px 1px white;animation:pop .55s ease-out forwards}@keyframes pop{to{transform:translateY(-28px);opacity:0}}@media(max-width:680px){.wrap{padding:14px 10px 28px}.card{padding:12px;box-shadow:3px 4px 0 var(--line)}.intro{grid-template-columns:1fr 120px}.hero{max-height:160px}.setup,.stagegrid,.resultgrid{grid-template-columns:1fr}.patient svg{height:86px}.patient strong{font-size:12px}.patient span{font-size:10px}.side{display:grid;grid-template-columns:1fr 1fr;gap:8px}.side .card{margin-bottom:0}.tool{padding:8px}.stats{gap:4px}.stat{padding:6px}.preview{grid-template-columns:90px 1fr}.preview svg{width:90px}.arena svg{max-height:410px}.brand{letter-spacing:-1px}}
 .arena{background:radial-gradient(ellipse,#f0ffea,#accfbe);touch-action:none}.clinic-talk{min-height:70px;margin-top:8px;background:#fff5d8}.clinic-talk strong{display:block;font-size:12px;color:#903b51}.clinic-talk[data-miss="true"],.timer.urgent{background:#ffccd8}.aim-mark{position:absolute;width:32px;height:32px;border:2px solid #17473f;color:#17473f;border-radius:50%;display:grid;place-items:center;transform:translate(-50%,-50%);pointer-events:none;z-index:4;background:#dcfff64d}.target-ring{animation:ring .45s infinite alternate}@keyframes ring{to{opacity:.3}}.pop{pointer-events:none;z-index:3;background:#ffffdf;padding:3px 7px;border-radius:15px}.pop.miss{background:#ffced9;color:#861b36}@media(prefers-reduced-motion:reduce){.target-ring,.flash,.pop{animation:none!important}}
-.hero svg,.preview svg,.portrait svg,.arena svg{overflow:visible}
-.hero,.preview,.portrait,.arena{perspective:720px}
-.hero svg{animation:idle-turn 4.2s ease-in-out infinite;filter:drop-shadow(8px 14px 8px #42272142)}
-.patient svg{transition:transform .25s,filter .25s}
-.patient:hover svg,.patient.active svg{transform:perspective(430px) rotateY(-9deg) translateY(-2px);filter:drop-shadow(3px 4px 3px #60412647)}
-.arena #drawing{transform-origin:50% 68%;animation:idle-turn 5.2s ease-in-out infinite}
-.avatar-eyes{transform-box:fill-box;transform-origin:center;animation:avatar-blink 4.4s linear infinite}
+
+
+
+
+
+
+
 .patient-fx{position:absolute;z-index:2;pointer-events:none;left:73%;top:18%;font-size:clamp(32px,8vw,65px);font-weight:1000;color:#a42749;text-shadow:2px 2px white;animation:reaction-fx .62s ease-out both}
 .patient-fx.good{color:#935013}.arena .pop{z-index:4}.arena .aim-mark{z-index:5}
-@keyframes idle-turn{0%,100%{transform:rotateY(-5deg) translateY(0)}50%{transform:rotateY(5deg) translateY(-3px)}}
-@keyframes avatar-blink{0%,43%,48%,100%{transform:scaleY(1)}45%,46%{transform:scaleY(.09)}}
+
+
 @keyframes reaction-fx{0%{opacity:0;transform:translateY(12px) scale(.4) rotate(-22deg)}28%{opacity:1;transform:translateY(0) scale(1.25) rotate(10deg)}65%{opacity:1}100%{opacity:0;transform:translateY(-24px) rotate(-5deg)}}
-@media(prefers-reduced-motion:reduce){.hero svg,.avatar-eyes,.arena #drawing,.patient-fx{animation:none}}
+body{background-color:#ffe7b9;background-image:radial-gradient(#dcae7d 1px,transparent 1px);background-size:21px 21px}
+.showroom{display:grid;grid-template-columns:1.12fr 1fr;gap:0;padding:0;overflow:hidden}
+.stage,.arena,.portrait{background:radial-gradient(ellipse at 50% 57%,#904eaf 0%,#4d3485 51%,#261e53 98%);color:white}
+.stage{position:relative;isolation:isolate;display:flex;justify-content:center;align-items:center;flex-direction:column;overflow:hidden;padding:18px 10px;min-width:0;border-right:2px solid var(--line)}
+.spotlight,.stage:before,.stage:after{position:absolute;inset:0;pointer-events:none;z-index:-1;content:""}
+.spotlight{background:radial-gradient(ellipse at 50% 82%,#ffd0eb7d,transparent 45%),repeating-conic-gradient(from 0deg at 50% 65%,#ffffff08 0 12deg,transparent 12deg 24deg);mask-image:linear-gradient(black,transparent 86%)}
+.stage:before,.stage:after{background:linear-gradient(to bottom,#ffe8b855,transparent 85%);clip-path:polygon(6% 0,16% 0,98% 97%,23% 100%);transform-origin:12% 0;animation:sweep 6s ease-in-out infinite alternate}
+.stage:after{scale:-1 1;transform-origin:50% 0;animation-delay:-4s}
+@keyframes sweep{from{transform:rotate(-8deg)}to{transform:rotate(12deg)}}
+.stage-title{display:flex;gap:12px;align-items:center;line-height:1;z-index:1}
+.stage-title h1{font-size:26px;margin:0;color:#fff4c5}
+.stage-title small{font-weight:800;letter-spacing:2px}
+.hero{width:100%;max-height:none;position:relative;cursor:grab;touch-action:pan-y}
+.hero:active{cursor:grabbing}
+.hero canvas{width:100%;display:block;position:relative;mask-image:linear-gradient(#000 93%,transparent)}
+.caption{font-size:12px;letter-spacing:1px;color:#e5dafa;margin:4px auto 14px}
+.bubble{border-radius:20px;background:#fff7e6;color:#291e3e;font-size:16px;font-weight:800;padding:13px 18px;position:relative;text-align:center;box-shadow:0 4px 0 #1d153a}
+.bubble:before{content:"";position:absolute;top:-10px;left:43%;border:6px solid transparent;border-bottom:6px solid #fff7e6}
+.dressing{padding:24px;min-width:0}
+.patient{padding:5px 2px 8px;text-align:center;background:#f5e6d4;overflow:hidden}
+.patient canvas{width:100%;display:block;margin:auto;max-width:124px}
+.patient strong{font-size:15px;margin:5px auto 0}
+.patient.active{background:#a3efda}
+.patient:hover{background:#ffd688}
+.patient span{display:block;white-space:nowrap;font-size:11px}
+.request{font-size:14px;margin:14px 0 10px;line-height:1.6}
+.colors{margin:15px 0 9px;gap:clamp(5px,1vw,11px)}
+.colors button{width:clamp(28px,7.7vw,38px);height:auto;aspect-ratio:1}
+.sign{display:flex;align-items:center;gap:10px;margin:6px 0}
+.sign .input{min-width:0;flex:1;padding:8px 10px}
+.play{width:100%;padding:13px;font-size:17px}
+.rules{margin-top:12px;font-size:12px}
+#drawing canvas{display:block;width:100%;max-width:515px;margin:auto;touch-action:none}
+.mirror{position:absolute;right:1%;top:3%;border:3px solid #fff4cc;width:22%;border-radius:50%;overflow:hidden;background:radial-gradient(circle,#ffda9e,#ff7f77);pointer-events:none;box-shadow:0 4px 0 #271b50}
+.mirror canvas{width:100%;display:block}
+.portrait canvas{display:block;width:100%;margin:auto}
+.portrait b{color:white}
+.arena .event{color:#261627}
+.aim-mark{border-color:#fff;color:#fff;box-shadow:0 0 0 1px #291f52}
+@media(max-width:740px){
+  .showroom{grid-template-columns:1fr}
+  .stage{border-right:none;border-bottom:2px solid var(--line);padding:12px 8px}
+  .stage-title h1{font-size:19px}
+  .stage-title small{font-size:11px}
+  .hero{max-width:310px;width:min(85%,34vh)}
+  .bubble{font-size:13px;padding:8px 10px}
+  .caption{font-size:10px;margin:3px auto 9px}
+  .dressing{padding:14px}
+  .dressing h2{font-size:18px}
+  .patient canvas{max-width:99px}
+  .styles{gap:6px}
+  .styles .small{padding:7px 6px}
+}
+@media(prefers-reduced-motion:reduce){.stage:before,.stage:after,.patient-fx{animation:none}}
+
 </style></head><body><div class="wrap"><header><div class="brand">Hair We <b>Go!</b> ✂</div><div class="stamp" id="engine">C++ 核心载入中</div></header><main id="app"><section class="card"><h2>正在启动游戏……</h2><p>如果一直停在此处，当前文件预览可能禁止网页脚本。请用支持 JavaScript 和 WebAssembly 的浏览器，通过网站链接或本地 HTTP 服务打开。</p><noscript><p><b>当前环境没有启用 JavaScript，无法运行游戏。</b></p></noscript></section></main><footer>HAIR WE GO! · 期末专题试玩版<br>娱乐化模拟：毛囊数量、供发区健康度、工具与即时生长均为虚构游戏规则，并非医学指导。</footer></div><script>
 'use strict';
 const wasmBase64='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';
@@ -22,44 +76,509 @@ const patients=[{name:'阿杰',title:'明天结婚的新郎',goal:40,style:0,col
 const hairstyles=['韩系中分','超级油头','爆炸头','冲天莫西干'], colorNames=['自然黑','深棕','金黄','火焰红','梦幻紫','薄荷绿','银白'], colors=['#302a2a','#815136','#d4a63d','#cc4058','#7957b0','#39996c','#aaaab5'];
 const zoneNames=['左头顶','右头顶','中央','左发际线','右发际线'];
 const moods=['暴怒','悲伤','疑惑','满意','开心','狂喜'];
-const reactions=['医生！！我要求见院长！','我原本只是秃头，现在是有造型的秃头……','医生，你确定这是今年流行的发型？','不错，终于不用靠帽子撑颜值了。','我要马上换头像！','你就是毛囊界的神！'];
-const hairShapes=[`M91 161 Q66 109 81 66 Q97 28 148 24 Q178 18 200 48 Q222 18 252 24 Q303 28 319 66 Q334 109 309 161 L285 139 Q268 86 200 66 Q132 86 115 139Z`,`M89 157 Q66 113 82 74 Q85 38 132 29 Q206 -2 304 21 Q349 34 316 63 L310 157 L285 137 L282 91 Q208 116 142 83 L113 144Z`,`M84 163 Q49 139 63 105 Q34 78 65 55 Q52 22 87 18 Q102 -6 140 12 Q165 -10 200 8 Q235 -10 260 12 Q298 -6 313 18 Q348 22 335 55 Q366 78 337 105 Q351 139 316 163 L285 136 Q244 101 200 116 Q156 101 115 136Z`,`M93 151 L88 116 Q100 90 127 76 L141 128 L148 53 L158 9 L177 35 L193 0 L217 34 L243 9 L251 56 L259 128 L273 76 Q300 90 312 116 L307 151 L281 133 L252 130 L148 130 L119 133Z`];
-const shapeLines=[`M184 53 Q126 45 101 108 M216 53 Q274 45 299 108 M166 68 Q132 75 118 115 M234 68 Q268 75 282 115`,`M104 79 Q158 22 258 35 M145 83 Q214 46 303 42 M177 92 Q242 66 296 57`,`M85 64 q18 -25 34 0 t34 0 t34 0 t34 0 t34 0 t34 0 M95 98 q18 -25 34 0 t34 0 t34 0 t34 0 t34 0`,`M168 111 L170 42 M199 113 L198 26 M230 111 L232 42`];
+
+
+
 let w, p=0,s=0,c=0,name='玩家', screen='setup', frame=0,last=0, lastPhase=0, resultSaved=false, statusText='', sound=true, record=[];let audio;
 try{record=JSON.parse(localStorage.getItem('hairwego_trial_v1')||'[]');if(!Array.isArray(record))record=[];}catch(e){}
 const esc=x=>String(x).replace(/[&<>"']/g,a=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[a]));
 const G=k=>w.get(k), phase=()=>G(0);function beep(good=true){if(!sound)return;try{audio ||= new (window.AudioContext||window.webkitAudioContext)();audio.resume();let o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.setValueAtTime(good?540:170,audio.currentTime);o.frequency.exponentialRampToValueAtTime(good?800:110,audio.currentTime+.07);g.gain.setValueAtTime(.045,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.09);o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+.1)}catch(e){}}
-// Coordinates of the 90 possible front cells and 100 donor cells, in SVG units.
+// Logical screen coordinates of the implant and extraction sites.
 const front=Array.from({length:90},(_,i)=>{let z=Math.floor(i/18),j=i%18;let bases=[[118,74],[252,74],[169,53],[110,130],[204,130]];let [x,y]=bases[z];return {x:x+(j% (z<3?3:6))*(z<3?15:14),y:y+Math.floor(j/(z<3?3:6))*(z<3?9:11)}});
 const back=Array.from({length:100},(_,i)=>({x:106+(i%10)*21,y:153+Math.floor(i/10)*10}));
-function body(q){return `<path d="M38 355 Q54 296 158 284 H242 Q346 296 362 355Z" fill="${q.shirt}" stroke="#393139" stroke-width="4"/><rect x="169" y="265" width="62" height="50" rx="15" fill="${q.skin}" stroke="#6e493b" stroke-width="3"/>${q.face==='tie'?'<path d="M166 303 L200 318 L234 303 L214 331 L223 355 H177 L186 331Z" fill="#b84959" stroke="#393139" stroke-width="2"/>':q.face==='tank'?'<path d="M64 325 L100 355 M336 325 L300 355" stroke="#fff1d3" stroke-width="13"/>':''}<ellipse cx="83" cy="191" rx="20" ry="29" fill="${q.skin}" stroke="#6e493b" stroke-width="3"/><ellipse cx="317" cy="191" rx="20" ry="29" fill="${q.skin}" stroke="#6e493b" stroke-width="3"/>`;}
-function face(q,m){let brows=m===0?'M119 166 L172 181 M228 181 L281 166':m===1?'M119 179 L172 165 M228 165 L281 179':m===2?'M119 168 L172 159 M228 175 L281 175':'M119 175 Q146 158 172 175 M228 175 Q254 158 281 175';let eyes=m===4?'M124 205 Q145 178 166 205 M234 205 Q255 178 276 205':`<ellipse cx="145" cy="199" rx="26" ry="29" fill="#fffdf3" stroke="#644235" stroke-width="2.5"/><ellipse cx="255" cy="199" rx="26" ry="29" fill="#fffdf3" stroke="#644235" stroke-width="2.5"/>${m===5?[145,255].map(x=>`<path d="M${x} 183 l5 11 13 0 -10 8 4 13 -12 -8 -12 8 4 -13 -10 -8 13 0Z" fill="#f1b83f" stroke="#a4732a"/>`).join(''):`<circle cx="${m===2?152:149}" cy="200" r="10" fill="#302b2b"/><circle cx="${m===2?262:251}" cy="200" r="10" fill="#302b2b"/><circle cx="151" cy="196" r="3" fill="white"/><circle cx="253" cy="196" r="3" fill="white"/>`}`;if(m===4)eyes=`<path d="${eyes}" fill="none" stroke="#54352e" stroke-width="6" stroke-linecap="round"/>`;return `<path d="${brows}" stroke="#54352e" stroke-width="8" stroke-linecap="round" fill="none"/><g class="${m===2||m===3?'avatar-eyes':''}" style="animation-delay:${-performance.now()%4400}ms">${eyes}</g>${q.face==='glasses'?'<g fill="none" stroke="#393139" stroke-width="4"><rect x="111" y="175" width="68" height="51" rx="16"/><rect x="221" y="175" width="68" height="51" rx="16"/><path d="M179 192 H221"/></g>':''}<ellipse cx="200" cy="225" rx="22" ry="15" fill="#dd966f" stroke="#a96d53" stroke-width="2"/><ellipse cx="115" cy="236" rx="17" ry="8" fill="#e8817b" opacity=".5"/><ellipse cx="285" cy="236" rx="17" ry="8" fill="#e8817b" opacity=".5"/>${m>=4?'<path d="M156 248 Q200 306 244 248Z" fill="#743b39" stroke="#63352f" stroke-width="3"/><path d="M162 249 H238 L232 258 H168Z" fill="white"/><ellipse cx="200" cy="279" rx="17" ry="7" fill="#e98791"/>':m===3?'<path d="M169 252 Q200 276 231 252" stroke="#8a4e42" fill="none" stroke-width="4" stroke-linecap="round"/>':m===0?'<path d="M163 247 H237 L232 268 H168Z" fill="white" stroke="#723e36" stroke-width="3"/><path d="M166 257 H234 M182 247 V266 M218 247 V266" stroke="#723e36" stroke-width="2"/><path d="M291 142 l10 10 10 -10 M301 132 V161" stroke="#c53a42" fill="none" stroke-width="4"/>':'<path d="M169 266 Q200 243 231 266" stroke="#8a4e42" fill="none" stroke-width="4" stroke-linecap="round"/>'}${m===1?'<path d="M128 222 Q110 250 128 254 Q146 250 128 222 M272 222 Q254 250 272 254 Q290 250 272 222" fill="#6fb8e8"/>':''}`;}
-function portrait({pid=p,sty=s,col=c,mood=3,progress=[0,0,0,0,0],interactive=false,donor=false,id='a'}={}){const q=patients[pid];const hairColor=colors[col], poses=[
-  {outline:'M87 171 Q63 39 200 29 Q337 39 313 171 L303 242 Q262 301 200 303 Q138 301 97 242Z',detail:'<path d="M119 148 Q128 130 143 127 M256 127 Q274 130 282 148" stroke="#9b6046" stroke-width="2.5" opacity=".46"/><path d="M173 304 L200 315 L227 304 L224 330 L200 320 L176 330Z" fill="#242335" stroke="#171824" stroke-width="3"/><circle cx="200" cy="318" r="5" fill="#ffbd67"/><path d="M273 317 q9 -14 19 1 q-7 17 -19 -1" fill="#f27c9b"/><path d="M280 325 l-7 14" stroke="#40775b" stroke-width="3"/>'},
-  {outline:'M86 170 Q76 33 200 30 Q324 33 314 170 L299 246 Q285 295 200 302 Q115 295 101 246Z',detail:'<path d="M156 141 Q200 130 244 141 M173 151 Q200 145 227 151" fill="none" stroke="#9c6249" stroke-width="3" opacity=".46"/><rect x="255" y="310" width="53" height="28" rx="5" fill="#f4ce85" stroke="#302434" stroke-width="3"/><text x="282" y="328" text-anchor="middle" font-size="10" font-weight="900">KPI</text>'},
-  {outline:'M87 171 Q75 36 200 30 Q325 36 313 171 L310 244 Q297 267 268 281 L237 299 H163 L132 281 Q103 267 90 244Z',detail:'<path d="M102 123 Q200 102 298 123 L306 148 Q200 126 94 148Z" fill="#8d60c9" stroke="#352744" stroke-width="3"/><path d="M107 130 Q200 111 290 129" fill="none" stroke="#e0b4ff" stroke-width="3"/><path d="M196 117 l-11 15 h10 l-3 13 15 -19 h-10 l5 -9Z" fill="#ffe166"/>'}
-];
-const pose=poses[pid], skinId=id+'skin', clothId=id+'cloth';
-let out=`<svg viewBox="0 0 400 360" xmlns="http://www.w3.org/2000/svg" aria-label="${donor?'后脑勺供发区':'患者正面'}">
-  <defs>
-    <radialGradient id="${skinId}" cx="36%" cy="28%" r="78%">
-      <stop stop-color="#fff0d7"/><stop offset=".49" stop-color="${q.skin}"/><stop offset="1" stop-color="#905144"/>
-    </radialGradient>
-    <linearGradient id="${clothId}" x2=".82" y2="1">
-      <stop stop-color="#fff5e0"/><stop offset=".28" stop-color="${q.shirt}"/><stop offset="1" stop-color="#29233c"/>
-    </linearGradient>
-  </defs>
-  <g ${interactive&&G(13)===1?'class="flash"':''}>
-    ${body({...q,shirt:'url(#'+clothId+')',skin:'url(#'+skinId+')'})}
-    <path d="${pose.outline}" fill="url(#${skinId})" stroke="#523637" stroke-width="4"/>
-    <path d="M104 147 Q96 72 165 53" fill="none" stroke="#fffaf2" stroke-width="7" stroke-opacity=".35" stroke-linecap="round"/>
-    ${donor?'':pose.detail}`;
-if(donor){out+=`<path d="M89 139 Q200 203 311 139 L305 235 Q280 297 200 299 Q120 297 95 235Z" fill="#49352d" stroke="#342923" stroke-width="3"/><rect x="96" y="142" width="208" height="110" rx="14" fill="#7fbb8a" fill-opacity=".2" stroke="#92e0aa" stroke-width="2" stroke-dasharray="5 4"/><text x="200" y="105" text-anchor="middle" fill="#966444" font-size="13" font-weight="bold">DONOR AREA · 后脑勺</text>`;}
-else{if(pid<2){out+=`<path d="M88 164 Q86 120 103 108 L113 149 L107 175 L93 181Z M312 164 Q314 120 297 108 L287 149 L293 175 L307 181Z" fill="${progress.some(v=>v>0)?hairColor:colors[patients[pid].color]}" stroke="#342923" stroke-width="2.5"/>`;if(pid===0)out+=`<path d="M150 49 Q200 24 250 49 L239 63 Q200 48 161 63Z" fill="${progress.some(v=>v>0)?hairColor:colors[patients[pid].color]}" stroke="#342923" stroke-width="2"/>`; }const regions=[[0,0,150,120],[250,0,150,120],[150,0,100,120],[0,120,200,55],[200,120,200,55]];out+=`<defs>${regions.map(([x,y,ww,h],i)=>{let pr=progress[i];let hh=h*pr;let top=y+h-hh;let bump=Math.min(12,hh/2);return `<clipPath id="${id}clip${i}">${pr===0?'':pr===1?`<rect x="${x}" y="${y}" width="${ww}" height="${h}"/>`:`<path d="M${x} ${top+bump} Q${x+ww*.25} ${top-bump} ${x+ww*.5} ${top+bump/3} T${x+ww} ${top+bump} V${y+h} H${x}Z"/>`}</clipPath>`}).join('')}</defs>`;for(let i=0;i<5;i++)out+=`<g clip-path="url(#${id}clip${i})"><path d="${hairShapes[sty]}" fill="${hairColor}" stroke="#312b2b" stroke-width="3"/><path d="${shapeLines[sty]}" fill="none" stroke="white" stroke-opacity=".23" stroke-width="5" stroke-linecap="round"/></g>`;out+=face(q,mood);}
-if(interactive){const points=donor?back:front, t=G(7);let scan=-1;if(!donor&&G(14)){let low=2;for(let i=0;i<5;i++){let r=w.count(i)/w.cap(i);if(r<low){low=r;scan=i}}}for(let i=0;i<points.length;i++){if(!donor&&i%18>=w.cap(Math.floor(i/18)))continue;let {x,y}=points[i],u=w.used(i),a=i===t&&!u,fill=u?(donor?'#b98d75':hairColor):a?(G(8)?'#ffcf45':'#80e4aa'):(donor?'#bba28b':'#fbe4bc');out+=`<g data-i="${i}"><circle cx="${x}" cy="${y}" r="${a?7.5:5.4}" fill="${fill}" stroke="${a?'#354c40':u?'#6a4e3d':scan===Math.floor(i/18)?'#00a05f':'#fff8e1'}" stroke-width="${a?2:1.2}"/>${u&&!donor?`<path d="M${x-3} ${y} q-3 -9 3 -13" stroke="${hairColor}" stroke-width="3.2" stroke-linecap="round" fill="none"/>`:''}${a?`<circle cx="${x}" cy="${y}" class="target-ring" r="10" fill="none" stroke="${G(8)?'#eab43a':'#38aa6d'}" stroke-width="2"/>`:''}<circle cx="${x}" cy="${y}" r="8" fill="transparent"/></g>`;}}
-return out+'</g></svg>';}
+// The cast is built out of solid ellipsoids. An orthographic depth buffer
+// resolves their intersections so the same model works from either side.
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const {sin, cos, sqrt, abs, max, min, PI} = Math;
+const clamp = (v, low=0, high=1) => min(high,max(low,v));
+const rgb = hex => parseInt(hex.slice(1),16);
+const palettes = new Map();
+function material(color) {
+  if (palettes.has(color)) return palettes.get(color);
+  const ramp = new Uint32Array(256 * 64);
+  for (let shade=0; shade<256; shade++) {
+    const light = .46 + shade*.00255;
+    for(let gloss=0;gloss<64;gloss++) {
+      const channel = (shift,tint)=>min(255,Math.round(((color>>shift)&255)*light + gloss*tint));
+      ramp[shade*64+gloss]=(255<<24)|(channel(0,1.32)<<16)|(channel(8,1.14)<<8)|channel(16,1.1);
+    }
+  }
+  palettes.set(color,ramp);
+  return ramp;
+}
+function rotation(yaw,pitch,roll) {
+  const a=cos(yaw), b=sin(yaw), d=cos(pitch), e=sin(pitch), f=cos(roll), g=sin(roll);
+  return [a*f-b*e*g,-d*g,b*f+a*e*g,a*g+b*e*f,d*f,b*g-a*e*f,-b*d,e,a*d];
+}
+const identity=rotation(0,0,0);
+function transform(matrix,x,y,z) {
+  return [matrix[0]*x+matrix[1]*y+matrix[2]*z,
+          matrix[3]*x+matrix[4]*y+matrix[5]*z,
+          matrix[6]*x+matrix[7]*y+matrix[8]*z];
+}
+function makeStudio(canvas) {
+  const ctx=canvas.getContext('2d');
+  const width=canvas.width, height=canvas.height, scale=width/400;
+  const image=ctx.createImageData(width,height);
+  const pixels=new Uint32Array(image.data.buffer);
+  const depth=new Float32Array(width*height);
+  // Project the quadratic form of the rotated ellipsoid, then evaluate the
+  // front surface and its normal only inside the projected silhouette.
+  function solid(center,axes,rx,ry,rz,color,shine) {
+    const cx=center[0]*scale, cy=center[1]*scale, cz=center[2]*scale;
+    const [u,v,w]=axes;
+    const xx=(rx*scale)**2, yy=(ry*scale)**2, zz=(rz*scale)**2;
+    const cov=(i,j)=>u[i]*u[j]*xx+v[i]*v[j]*yy+w[i]*w[j]*zz;
+    const a=cov(0,0), b=cov(0,1), c=cov(1,1), d=cov(0,2), e=cov(1,2);
+    const det=a*c-b*b;
+    if(det<.0001)return;
+    const A=c/det, B=-b/det, C=a/det;
+    const slopeX=d*A+e*B, slopeY=d*B+e*C;
+    const radius=sqrt(max(.000001,cov(2,2)-slopeX*d-slopeY*e));
+    const ramp=material(color);
+    const yMin=max(0,Math.ceil(cy-sqrt(c))),yMax=min(height-1,Math.floor(cy+sqrt(c)));
+    for(let row=yMin;row<=yMax;row++){
+      const y=row-cy, mid=cx-B*y/A, half=sqrt(max(0,(1-y*y/c)/A));
+      const xMin=max(0,Math.ceil(mid-half)), xMax=min(width-1,Math.floor(mid+half));
+      for(let col=xMin, i=row*width+xMin;col<=xMax;col++,i++){
+        const x=col-cx;
+        const t=sqrt(max(0,1-A*x*x-2*B*x*y-C*y*y));
+        const z=cz+x*slopeX+y*slopeY+radius*t;
+        if(z<=depth[i])continue;
+        depth[i]=z;
+        const nx=radius*(A*x+B*y)-slopeX*t, ny=radius*(B*x+C*y)-slopeY*t;
+        const inv=1/sqrt(nx*nx+ny*ny+t*t+.0000001);
+        const diffuse=(-.48*nx-.67*ny+.56*t)*inv;
+        const spec=max(0,(-.27*nx-.38*ny+.884*t)*inv);
+        const rim=max(0,1-t*inv);
+        const high=spec*spec*spec*spec;
+        const gloss=min(63, (shine*high*high*high*high*high+rim*rim*(18+max(0,nx*inv)*35))|0);
+        const shade=clamp((diffuse+.58)*164,0,255)|0;
+        pixels[i]=ramp[shade*64+gloss];
+      }
+    }
+  }
+  function finish(){
+    // Soften contact shadows along the seams of the sculpt.
+    const step=max(1,Math.round(3*scale)),line=step*width;
+    for(let i=line+step;i<pixels.length-line-step;i++){
+      if(depth[i]===-1000)continue;
+      const z=depth[i]+step*1.4;
+      let occlusion=0;
+      if(depth[i-step]>z)occlusion++;
+      if(depth[i+step]>z)occlusion++;
+      if(depth[i-line]>z)occlusion++;
+      if(depth[i+line]>z)occlusion++;
+      if(!occlusion)continue;
+      const k=256-occlusion*20, col=pixels[i];
+      pixels[i]=0xff000000|((((col&0xff00ff)*k)>>>8)&0xff00ff)|((((col&0xff00)*k)>>>8)&0xff00);
+    }
+    ctx.putImageData(image,0,0);
+  }
+  return {solid,finish,clear(){depth.fill(-1000);pixels.fill(0)},ctx,scale};
+}
+
+function act(view, now) {
+  const {pid,role,style,hue,studio}=view;
+  const live=role==='play', donor=live&&phase()===1, mirror=role==='mirror';
+  const mini=role==='cast', reveal=role==='after', star=role==='hero';
+  const active=live||mirror, calm=reducedMotion.matches;
+  const age=calm?5:(now-view.created)/1000;
+  const t=calm?1:now/1000+pid*1.34;
+  const entry=clamp(age/(reveal?1.12:.85));
+  const lift=sin(PI*entry);
+  const reactionTime=active&&reaction?(reaction.until-now)/700:0;
+  const miss=reactionTime>0&&reaction.mood===0;
+  const hit=calm?0:sin(PI*clamp(reactionTime));
+  const excitement=active&&G(5)>=4;
+  const surprise=active&&G(13)===1;
+  const happy=star||reveal&&view.mood>=3||excitement;
+  const frown=miss||reveal&&view.mood<3;
+  const idle=active ? .025 : mini ? .16 : .29;
+  const cycle=calm?0:max(0,sin(t*1.55))**4;
+  const pose=calm?0:star||reveal||mini?max(lift,cycle):max(hit,excitement?cycle:0);
+  const spin=reveal&&!calm?2*PI*(1-entry)**2:0;
+  const sway=calm?0:sin(t*1.6)*idle;
+  const yaw=(donor?PI:0)+sway+spin+view.turn+(miss?-.08*hit:0)+(star?-.77*(1-entry)**3:0);
+  const tilt=calm?0:sin(t*2.3)*idle*.25+hit*(miss?.07:-.034)+(star||reveal?lift*-.14:0);
+  const pitch=(active && !donor ? .09 : 0)+(calm?0:cos(t*1.95)*.045)+(miss?.12:-.07)*hit;
+  const bounce=calm?0:sin(t*2.8)*(active?1.3:3.2)-(miss?-4:4)*hit+lift*(star||reveal?10:0);
+  const scale=active ? 1 : mini ? .99 : .94;
+  const skin=[0xffbc91,0xeca070,0xc97c50][pid], blush=[0xff827e,0xe97361,0xb95146][pid];
+  const hair=rgb(colors[hue]), ink=0x261932, black=0x261c27, snow=0xfff9e8, gold=0xffbd38;
+  const costume=[0x223b60,0x197678,0x6332ac][pid];
+  const head=rotation(yaw,pitch,tilt);
+  const torso=rotation(yaw*.74+(donor?.26*PI:0),0,tilt*.24);
+  const headY=174+bounce;
+  let matrix=torso, pivot=312, dy=0;
+  function project(x,y,z) {
+    const [a,b,c]=transform(matrix,x,y-pivot,z);
+    return [200+a*scale,180+(pivot+dy+b-180)*scale,c*scale];
+  }
+  function ball(x,y,z,rx,ry,rz,color,angle=0,shine=14,twist=0,tip=0){
+    const local=angle||twist||tip?rotation(twist,tip,angle):identity;
+    const axes=[0,1,2].map(i=>transform(matrix,local[i],local[i+3],local[i+6]));
+    studio.solid(project(x,y,z),axes,rx*scale,ry*scale,rz*scale,color,shine);
+  }
+  function stroke(points,radius,color){
+    for(let i=1;i<points.length;i++){
+      const [x,y,z]=points[i-1], [u,v,w]=points[i];
+      const dx=u-x,dy=v-y,dz=w-z, length=Math.hypot(dx,dy,dz);
+      ball(x+dx/2,y+dy/2,z+dz/2,length/2+radius,radius,radius,color,Math.atan2(dy,dx),13,-Math.asin(dz/length));
+    }
+  }
+  studio.clear();
+  const sides=[-1,1];
+  const breath=calm?0:3*sin(t*2.8);
+  ball(0,367+breath,-8,pid===2?150:133,78,67,costume);
+  ball(0,285,0,44,57,42,skin);
+  if(pid===0){
+    ball(0,344,54,44,57,10,snow);
+    for(const side of sides){
+      ball(side*51,337,54,18,55,9,0x415681,.55*side);
+      ball(side*17,319,72,20,14,10,0xdd244a,-side*.31,29);
+    }
+    ball(0,319,83,10,10,8,0xa30d38);
+    for(let k=0;k<6;k++)ball(70+9*cos(k*PI/3),337+9*sin(k*PI/3),59,9,9,7,0xff6e84);
+    ball(70,337,66,9,9,8,gold);
+  }else if(pid===1){
+    for(const side of sides)ball(side*22,320,59,15,30,10,snow,side*.66);
+    ball(0,331,72,13,14,12,0xff853f);
+    ball(0,360,70,13,24,9,0xf44b35);
+    ball(79,340,49,22,10,6,gold,-.15,44);
+  }else{
+    ball(0,309,26,75,31,36,skin);
+    for(const side of sides){
+      ball(side*105,338,-4,51,43,48,skin);
+      ball(side*76,335,39,19,49,17,costume,side*.09);
+    }
+    for(let k=-8;k<=8;k++)ball(k*8,353-k*k*.49,70-k*k*.32,5.4,5.4,5.4,gold,0,48);
+  }
+  // The groom waves, the manager adjusts his frames and Tony flexes.
+  if(!donor&&!mini&&(!active||pose>.03)){
+    for(const side of pid===2?sides:[1]){
+      const hx=side*(pid===1?147-41*pose:147+10*sin(9*t)*pose);
+      const hy=419-(pid===0?233:pid===1?214:204)*pose;
+      const hz=pid===1?111:60;
+      const elbow=side*(pid===2?141:125);
+      const length=Math.hypot(elbow-hx,348-hy);
+      ball((elbow+hx)/2,(348+hy)/2,hz-13,pid===2?33:24,length/2+19,27,pid===2?skin:costume,Math.atan2(hx-elbow,348-hy));
+      ball(hx,hy+16,hz-3,24,13,19,pid===2?0x14c8bc:snow);
+      ball(hx,hy,hz,25,25,20,skin);
+      for(let k=-1;k<=2;k++){
+        const length=pid===0?19+3*cos(k):pid===1&&k===-1?21:10;
+        ball(hx+(k-.5)*11,hy-11-length*.55,hz+6,7,length,9,skin,(k-.5)*.13);
+      }
+      ball(hx-19*side,hy-1,hz+12,10,16,10,skin,-.5*side);
+    }
+  }
+  matrix=head;
+  pivot=174;
+  dy=headY-174;
+  const faceWidth=[113,121,117][pid];
+  ball(0,174,0,faceWidth,124,102,skin,0,23);
+  ball(0,227,8,[99,106,110][pid],73,86,skin);
+  for(const side of sides){
+    ball(side*112,196,1,24,32,20,skin,-side*.24);
+    ball(side*117,197,16,12,18,6,blush,-side*.28);
+    if(pid===2)ball(side*119,222,14,7,7,7,gold,0,62);
+    ball(side*48,226,55,48,39,31,skin);
+    ball(side*74,225,81,15,7,3,blush,-side*.13,6,side*.32);
+  }
+  const phaseTime=t%3.85;
+  const blink=calm?1:clamp(abs(phaseTime-2.7)*14,.045,1);
+  const gaze=calm?0:sin(t*1.85)*4;
+  const speaking=active&&speech?.speaker===patients[pid].name&&now-speechAt<1650;
+  const talk=calm?0:speaking?abs(sin(t*14))*10:star?cycle*6:0;
+  const wink=star&&pid===0&&pose>.69;
+  const eyesShut=surprise||active&&G(13)===2||happy&&pid===2&&pose>.75;
+  for(const side of sides){
+    const x=side*46, y=196;
+    const open=(eyesShut || (wink && side===1)) ? .04 : miss ? 1.13 : blink;
+    const eyeSize=pid===1?21:24;
+    const irisX=x+gaze-side*2;
+    if(open>.18){
+      ball(x,y,93,eyeSize,26*open,13,snow,0,25);
+      ball(irisX,y-1,104,14,17*open,7,0x553030);
+      ball(irisX,y-2,110,10.8,13*open,4,ink,0,23);
+      ball(irisX-4,y-8*open,114,4.3,4.3*open,2,0xffffff);
+      ball(irisX+5,y+3*open,114,1.8,1.8*open,1.7,snow);
+    }else{
+      stroke([[x-18,y,99],[x,y+(happy?-7:6),102],[x+18,y,99]],3.6,ink);
+    }
+    const browY=155+(frown?6:0)+(calm?0:side*5*sin(t*2.3+pid))-pose*6;
+    ball(x,browY,95,26,pid===2?8:6,6,black,side*(frown?-.38:mini?.22:.11),12,side*.32);
+    if(pid===1){
+      const offset=pose*4;
+      for(let i=0;i<24;i++){
+        const a=i*PI/12,b=a+PI/12;
+        stroke([[x+33*cos(a),y+29*sin(a)-offset,119],[x+33*cos(b),y+29*sin(b)-offset,119]],3.5,ink);
+      }
+      ball(side*78,y-offset,117,5,5,5,gold);
+      ball(side*100,y-offset,64,4,4,61,ink,0,13,-.36*side);
+    }
+    if(frown||mini&&pid===0){
+      const drip=calm?0:((t+side*.1)%1)*25;
+      ball(side*82,211+drip,84,5,9,5,0x72dbff,0,56);
+    }
+    if(pid===0)for(let i=0;i<3;i++)ball(side*(63+i*6),232+i%2*3,85,2,2,2,0x9c5448);
+  }
+  if(pid===1)ball(0,193-pose*4,119,16,4,4,ink);
+  ball(0,220,101,15,12,14,blush,0,30);
+  if(pid===1){
+    for(const side of sides)ball(side*14,236,100,18,6,5,black,side*.16);
+  }
+  const jaw=happy?15:mini?6:9;
+  if(frown||surprise){
+    ball(0,252,92,19,20+talk*.5,8,0x491d32);
+    ball(0,261,99,12,7,4,0xff6887);
+  }else if(mini&&!speaking){
+    ball(0,251,91,18,3,5,ink,.14);
+  }else{
+    const halfWidth=happy?33:21;
+    for(let i=-12;i<=12;i++){
+      const u=i/12, x=u*halfWidth;
+      const opening=(jaw+talk)*sqrt(1-u*u);
+      const y=252-11*u*u;
+      ball(x,y,92-5*u*u,4,opening+2,8,0x51182d,0,1);
+      if(abs(i)<11)ball(x,y-opening*.60,100-5*u*u,3.5,opening*.27,2,snow,0,2);
+    }
+    ball(0,252+jaw*.6+talk*.7,100,happy?17:10,5+talk*.25,3,0xff627d);
+  }
+  if(pid===2){
+    for(let i=-4;i<=4;i++)ball(i*6,277-i*i*.29,76,3.6,5.5,4,0x412332,i*.12);
+  }
+  // Anchor locks to the scalp, with a separate spring for their tips.
+  const spring=calm?0:3*sin(t*2.8-.8)+hit*5+lift*7;
+  const coverage=star?1:reveal||live&&!donor?view.progress.reduce((sum,v)=>sum+v,0)/5:0;
+  const roots=coverage>.1?hair:[0x302034,0x522e2a,0x311d29][pid];
+  ball(0,174,-47,113,104,68,roots);
+  for(const side of sides){
+    ball(side*97,148,-4,22,53,44,roots,side*.13);
+    if(pid!==2){
+      for(let i=0;i<4;i++)ball(side*(94-i*4),139-i*9,30,13,29,20,roots,side*.35);
+    }
+  }
+  if(pid===2){
+    for(let i=0;i<32;i++){
+      const angle=i*PI/16;
+      ball(111*sin(angle),145,98*cos(angle),17,12,10,0x17bcbe,0,15,angle);
+    }
+    ball(0,146,109,16,10,4,gold);
+  }
+  if(coverage>0){
+    function lock(x,y,z,rx,ry,rz,angle,section,tip=0) {
+      const growth=star?1:view.progress[section];
+      if(growth<=.005)return;
+      const amount=sqrt(growth);
+      ball(x, y+(1-amount)*47+spring*amount,z-32*(1-amount),rx*amount,ry*amount,rz*amount,hair,angle,37,0,tip);
+    }
+    for(const side of sides){
+      const zone=side===-1?0:1;
+      if(style!==3){
+        lock(side*57,93,0,66,61,91,side*.28,zone);
+        lock(side*92,122,34,26,54,42,side*.22,zone+3);
+      }
+      if(style===0){
+        for(let k=0;k<5;k++){
+          lock(side*(36+k*12),64+k*10,49+k*7,49-k*3,29-k,46,side*(.33+.14*k),k<2?zone:zone+3);
+        }
+        lock(side*29,91,83,15,44,18,side*.78,2);
+      }
+      if(style===2){
+        for(let k=0;k<5;k++){
+          const a=k*.34;
+          lock(side*105*sin(a),116-74*cos(a),46,38,40,47,a,zone);
+          lock(side*(23+k*23),77+(k%2)*15,86,29,31,29,0,k<2?2:zone+3);
+        }
+      }
+      if(style===3){
+        for(let k=0;k<4;k++)lock(side*(62+11*k),101+7*k,52,9,26,20,side*.57,k<2?zone:zone+3);
+      }
+    }
+    if(style===1){
+      for(let i=0;i<7;i++)lock(-49+15*i,78-i*3,42+i*7,66,33,39,-.51,i<2?0:i<5?2:1);
+      lock(9,91,82,82,23,26,-.12,3);
+      lock(65,93,72,45,22,27,-.41,4);
+    }
+    if(style===3){
+      for(let i=-3;i<=3;i++)lock(i*3,68+abs(i)*5,i*28,26,59,23,.16*sin(i+t*.2),2,i*.2);
+    }
+    if(style===2)lock(0,60,0,75,47,73,0,2);
+  }
+  if(live&&!donor){
+    for(let i=0;i<front.length;i++){
+      if(i%18>=w.cap(Math.floor(i/18))||!w.used(i))continue;
+      const {x,y}=front[i];
+      ball(x-200,y-4,97,2.6,8,3,hair,.33);
+    }
+  }
+  studio.finish();
+  const ctx=studio.ctx;
+  ctx.setTransform(studio.scale,0,0,studio.scale,0,0);
+  if(live){
+    // Hit testing reads the exact same projected coordinates as the visible rings.
+    const points=donor?back:front;
+    const target=G(7);
+    let scan=-1;
+    if(!donor&&G(14)){
+      for(let j=0;j<5;j++)if(scan<0||view.progress[j]<view.progress[scan])scan=j;
+    }
+    view.dots=[];
+    for(let i=0;i<points.length;i++){
+      const region=Math.floor(i/18);
+      if(!donor&&i%18>=w.cap(region))continue;
+      const {x,y}=points[i];
+      const [px,py]=project(donor?200-x:x-200,y,donor?-96:85);
+      view.dots.push({x:px,y:py,i});
+      const used=w.used(i),focus=!used&&i===target;
+      const color=G(8)?'#ffca37':'#54ffa4';
+      if(focus){
+        ctx.beginPath();
+        ctx.arc(px,py,10+sin(t*7)*1.6,0,PI*2);
+        ctx.lineWidth=2.3;
+        ctx.strokeStyle=color;
+        ctx.stroke();
+      }
+      ctx.beginPath();
+      ctx.arc(px,py,used?2.4:focus?6.8:4.4,0,PI*2);
+      ctx.fillStyle=used?'#281c3299':focus?color:'#ffe5bb';
+      ctx.fill();
+      ctx.strokeStyle=scan===region?'#23f098':used?'#ffffff55':'#361932cf';
+      ctx.lineWidth=focus?2:1;
+      ctx.stroke();
+    }
+  }
+  if(!calm&&(star||reveal||excitement||miss)&&!mirror){
+    const burst=miss||excitement?hit:lift;
+    for(let k=0;k<16;k++){
+      const a=2*PI*k/16+.16*sin(t+k);
+      const radius=144+burst*17+10*cos(t*2+k);
+      const x=200+cos(a)*radius*1.04,y=177+sin(a)*radius;
+      const size=2+3*(1+sin(4*t+k*7))*.5+burst*5;
+      ctx.save();
+      ctx.translate(x,y);
+      ctx.rotate(t*.43+k);
+      ctx.fillStyle=miss?'#ff5577':['#ffe45e','#fffdf6','#5cffe9','#ff88ae'][k%4];
+      ctx.beginPath();
+      for(let i=0;i<8;i++){
+        const r=i%2?size*.31:size;
+        ctx.lineTo(cos(i*PI/4)*r,sin(i*PI/4)*r*1.45);
+      }
+      ctx.fill();
+      ctx.restore();
+    }
+  }
+  ctx.resetTransform();
+}
+
+const actors=new Map();
+function portrait({pid=p,sty=s,col=c,mood=3,progress=[0,0,0,0,0],id}){
+  const role=id.startsWith('pt')?'cast':id;
+  const label=role==='play'&&phase()===1?'后脑勺供发区':patients[pid].name;
+  const width={hero:560,play:600,mirror:160,cast:200,after:320,before:320}[role];
+  actors.set(id,{pid,style:sty,hue:col,mood,progress,role,turn:0,created:performance.now(),last:-Infinity});
+  return '<canvas data-actor="'+id+'" width="'+width+'" height="'+width*.9+'" role="img" aria-label="'+label+'"></canvas>';
+}
+function bindCast(){
+  for(const [id,actor] of actors){
+    const canvas=app.querySelector('canvas[data-actor="'+id+'"]');
+    if(!canvas){actors.delete(id);continue}
+    actor.studio=makeStudio(canvas);
+    act(actor,performance.now());
+  }
+}
+function animateCast(now){
+  if(!document.hidden){
+    for(const actor of actors.values()){
+      if(!actor.studio)continue;
+      const frameTime=actor.role==='cast'?75:actor.role==='mirror'?50:33;
+      if(now-actor.last<frameTime)continue;
+      actor.last=now;
+      if(actor.role==='hero'&&!actor.drag&&abs(actor.turn)>.001)actor.turn*=.9;
+      act(actor,now);
+    }
+  }
+  requestAnimationFrame(animateCast);
+}
+requestAnimationFrame(animateCast);
+app.addEventListener('pointerdown',e=>{
+  if(!e.target.matches('[data-actor="hero"]'))return;
+  const actor=actors.get('hero');
+  e.target.setPointerCapture(e.pointerId);
+  actor.drag={x:e.clientX,turn:actor.turn,id:e.pointerId};
+});
+app.addEventListener('pointermove',e=>{
+  const actor=actors.get('hero');
+  if(actor?.drag?.id!==e.pointerId)return;
+  actor.turn=clamp(actor.drag.turn+(e.clientX-actor.drag.x)*4/e.target.clientWidth,-1.15,1.15);
+});
+app.addEventListener('lostpointercapture',e=>{
+  const actor=actors.get('hero');
+  if(actor?.drag?.id===e.pointerId)actor.drag=null;
+});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 function board(){let rows=record.slice().sort((a,b)=>b.score-a.score||b.bonus-a.bonus||b.combo-a.combo).slice(0,8);return `<table class="table"><thead><tr><th>排名</th><th>玩家</th><th>患者</th><th>评分</th><th>连击</th></tr></thead><tbody>${rows.length?rows.map((r,i)=>`<tr><td>${i+1}</td><td>${esc(r.name)}</td><td>${esc(r.patient)}</td><td><b>${r.score}</b></td><td>${r.combo}</td></tr>`).join(''):'<tr><td colspan="5">还没有纪录，快来挑战！</td></tr>'}</tbody></table>`;}
-function setup(){clearAim();screen='setup';cancelAnimationFrame(frame);const q=patients[p];app.innerHTML=`<section class="card intro"><div><div class="eyebrow">THE MOST RIDICULOUS HAIR CLINIC</div><h1>秃头危机！<br>今天由你拯救。</h1><p class="muted">20 秒提取毛囊 → 60 秒造型植发 → 看患者到底是狂喜还是暴怒！</p><span class="pill">双阶段挑战</span><span class="pill">搞笑结局</span><span class="pill">真实 C++ 核心</span></div><div class="hero">${portrait({pid:2,sty:1,col:3,mood:5,progress:[1,1,1,1,1],id:'hero'})}</div></section><section class="card"><div class="eyebrow">STEP 01 / PATIENT</div><h2>选择你的患者</h2><div class="patientgrid">${patients.map((v,i)=>`<button class="patient ${p===i?'active':''}" onclick="pick(${i})">${portrait({pid:i,mood:2,id:'pt'+i})}<strong>${v.name} · ${v.title}</strong><span>目标 ${v.goal} 单位 · ${['M型脱发','头顶稀疏','全头改造'][i]}</span></button>`).join('')}</div><div class="quote" style="margin-top:12px">「${q.intro}」</div></section><section class="card"><div class="eyebrow">STEP 02 / DESIGN</div><h2>设计发型</h2><div class="setup"><div><p class="muted">患者希望：<b>${hairstyles[q.style]} / ${colorNames[q.color]}</b>。当然，你也可以故意不听。</p><div class="styles" style="margin:10px 0">${hairstyles.map((v,i)=>`<button class="small ${s===i?'active':''}" onclick="pickStyle(${i})">${v}</button>`).join('')}</div><div class="colors">${colors.map((v,i)=>`<button aria-label="${colorNames[i]}" title="${colorNames[i]}" style="background:${v}" onclick="pickColor(${i})">${c===i?'✓':''}</button>`).join('')}</div><div class="preview">${portrait({mood:4,progress:[1,1,1,1,1],id:'pr'})}<div><b>${hairstyles[s]} / ${colorNames[c]}</b><div class="muted">${s===q.style&&c===q.color?'完全符合患者需求！':'造型有点叛逆……'}</div></div></div></div><div><label for="player"><b>玩家名称</b></label><input class="input" id="player" maxlength="20" value="${esc(name)}" oninput="nameChanged(this.value)" placeholder="输入玩家名称"><p class="muted">点击普通点 +1，绿色 +2，金色 +3。提取的毛囊会成为植发库存；不要重复点击或点到脸。工具可以加速植发，但不会凭空增加库存。</p><div class="actions" style="margin-top:12px"><button class="primary" onclick="begin()">开始毛囊提取 →</button><button class="small" onclick="toggleSound()" id="sound">音效 ${sound?'开':'关'}</button></div></div></div></section><section class="card"><div class="eyebrow">LOCAL RECORDS</div><h2>植发大师排行榜</h2>${board()}<p class="note">本机纪录，不会跨设备同步。</p></section>`;}
+function setup(){
+  clearAim();
+  screen='setup';
+  cancelAnimationFrame(frame);
+  const q=patients[p];
+  app.innerHTML=`
+  <section class="showroom card">
+    <div class="stage">
+      <div class="spotlight"></div>
+      <div class="stage-title"><small>造型预览</small><h1>${q.name}</h1></div>
+      <div class="hero">${portrait({mood:4,progress:[1,1,1,1,1],id:'hero'})}</div>
+      <div class="caption">↔ 左右拖动，看看侧面</div>
+      <div class="bubble">${q.intro}</div>
+    </div>
+    <div class="dressing">
+      <h2>今天帮谁植发？</h2>
+      <div class="patientgrid">${patients.map((v,i)=>`
+        <button class="patient ${p===i?'active':''}" aria-pressed="${p===i}" onclick="pick(${i})">
+          ${portrait({pid:i,mood:2,id:'pt'+i})}
+          <strong>${v.name}</strong><span>${v.title}</span>
+        </button>`).join('')}
+      </div>
+      <p class="request">${['M 型脱发','头顶稀疏','全头改造'][p]} · 目标 ${q.goal} 单位<br>想要 <b>${hairstyles[q.style]} / ${colorNames[q.color]}</b></p>
+      <div class="styles">${hairstyles.map((v,i)=>`<button class="small ${s===i?'active':''}" aria-pressed="${s===i}" onclick="pickStyle(${i})">${v}</button>`).join('')}</div>
+      <div class="colors">${colors.map((v,i)=>`<button aria-label="${colorNames[i]}" aria-pressed="${c===i}" title="${colorNames[i]}" style="background:${v}" onclick="pickColor(${i})">${c===i?'✓':''}</button>`).join('')}</div>
+      <p class="muted">${hairstyles[s]} / ${colorNames[c]} · ${s===q.style&&c===q.color?'完全符合患者需求！':'患者已经开始怀疑你了……'}</p>
+      <div class="sign"><input class="input" id="player" aria-label="玩家名称" maxlength="20" value="${esc(name)}" oninput="nameChanged(this.value)" placeholder="玩家名称"><button class="small" onclick="toggleSound()" id="sound">音效 ${sound?'开':'关'}</button></div>
+      <button class="primary play" onclick="begin()">开始毛囊提取 →</button>
+      <p class="muted rules">20 秒提取，60 秒植发。点绿色或金色目标有加成，避开脸和已经处理过的位置。</p>
+    </div>
+  </section>
+  <section class="card"><h2>本机排行榜</h2>${board()}</section>`;
+  bindCast();
+}
+
 function pick(i){p=i;s=patients[i].style;c=patients[i].color;setup()}function pickStyle(i){s=i;setup()}function pickColor(i){c=i;setup()}function nameChanged(v){name=v}function toggleSound(){sound=!sound;if($('sound'))$('sound').textContent='音效 '+(sound?'开':'关');if(sound)beep()}
 const dialogue=[
  {start:'医生，明天结婚，能不能把聚光灯调暗一点？',miss:['那是我的耳朵！明天还要用它听誓词。','医生，我刚刚差点把「我愿意」喊出来。'],combo:['这手速够快！我婚礼抢红包可以请你当伴郎吗？','再来几根，结婚照还能拍正面！'],end:['我明天可以叫摄影师开闪光灯了！','我明天是去结婚，还是去主持音乐祭？']},
@@ -82,16 +601,16 @@ function say(line,patient=false,force=false,miss=false){
 }
 function react(mood,miss=false){
   reaction={mood,until:performance.now()+700};
-  const drawing=$('drawing');
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!drawing.animate)return;
+  if(reducedMotion.matches||(!miss&&G(5)%4!==0))return;
   const arena=$('arena');
-  arena.getAnimations().forEach(animation=>animation.cancel());
-  const gesture=miss
-    ? ['rotateY(-12deg) rotateZ(-5deg) translateX(-8px)','rotateY(9deg) rotateZ(3deg)']
-    : p===2?['translateY(-10px) scale(1.035,.95)','translateY(2px) scale(.99,1.02)']
-      : p===1?['rotateY(10deg) rotateZ(3deg)','rotateY(-3deg)']
-        : ['rotateZ(-4deg) translateY(-6px)','rotateZ(3deg)'];
-  arena.animate(['none',...gesture,'none'].map(transform=>({transform})),{duration:miss?420:330,easing:'ease-out'});
+
+
+
+
+
+
+
+
   if(!miss&&G(5)%4!==0)return;
   arena.querySelector('.patient-fx')?.remove();
   const fx=document.createElement('span');
@@ -103,7 +622,7 @@ function react(mood,miss=false){
 }
 function begin(){if(!w)return;name=name.trim()||'玩家';w.start(p,s,c,Date.now()>>>0);screen='game';lastPhase=0;last=0;resultSaved=false;statusText='准备好了吗？';beep();renderGame(true);frame=requestAnimationFrame(loop)}
 const eventText=['','阿嚏！患者头部晃动！','患者睡着了，目标移动变慢。','幸运事件！','嗝！精准目标重新排列。'];
-function renderGame(rebuild=false){let ph=phase();if(ph===3){showResult();return}let donor=ph===1;if(rebuild||lastPhase!==ph){lastPhase=ph;clearAim();eventSeen=0;warned=false;reaction=null;say(donor?dialogue[p].start:'镜子先收起来，左边还在施工，右边已经在试营业。',donor,true);statusText=donor?'医生，别把我剩下的头发全拔光！':'毛囊库存已就绪，开始造型吧！';app.innerHTML=`<div class="stagegrid"><section class="card"><div class="eyebrow">STAGE ${donor?'01 / EXTRACTION':'02 / IMPLANTATION'}</div><h2>${donor?'毛囊提取 · 后脑勺':'植发手术 · 正面'}</h2><div class="stats"><div class="stat timer"><small>倒计时</small><b id="time"></b></div><div class="stat"><small>毛囊库存</small><b id="stock"></b></div><div class="stat"><small>${donor?'已提取':'植发进度'}</small><b id="quantity"></b></div><div class="stat"><small>COMBO</small><b id="combo"></b></div></div><div class="bar"><div id="timebar" class="fill"></div></div><div class="arena" id="arena"><div id="drawing"></div><div class="event hide" id="event"></div></div><div class="legend"><i style="background:#fbe4bc;border:1px solid #b09b70"></i>普通 +1 <i style="background:#80e4aa"></i>移动精准点 +2 <i style="background:#ffcf45"></i>金色 +3 · 可按住拖动瞄准，松手操作</div><div class="quote clinic-talk" id="quote" role="status"><strong id="speaker"></strong><span id="speech"></span></div><div class="actions" style="margin-top:12px"><button class="primary" onclick="nextPhase()">${donor?'结束提取，开始植发 →':'完成手术，查看成果 →'}</button><button class="small" onclick="leave()">返回首页</button></div></section><aside class="side"><section class="card"><h3>${donor?'提取目标':'植发工具'}</h3><div id="tools"></div></section><section class="card"><h3>${donor?'供发区状态':'区域进度'}</h3><div id="regions"></div><p class="note" id="detail"></p></section></aside></div>`;}
+function renderGame(rebuild=false){let ph=phase();if(ph===3){showResult();return}let donor=ph===1;if(rebuild||lastPhase!==ph){lastPhase=ph;clearAim();eventSeen=0;warned=false;reaction=null;say(donor?dialogue[p].start:'镜子先收起来，左边还在施工，右边已经在试营业。',donor,true);statusText=donor?'医生，别把我剩下的头发全拔光！':'毛囊库存已就绪，开始造型吧！';app.innerHTML=`<div class="stagegrid"><section class="card"><div class="eyebrow">STAGE ${donor?'01 / EXTRACTION':'02 / IMPLANTATION'}</div><h2>${donor?'毛囊提取 · 后脑勺':'植发手术 · 正面'}</h2><div class="stats"><div class="stat timer"><small>倒计时</small><b id="time"></b></div><div class="stat"><small>毛囊库存</small><b id="stock"></b></div><div class="stat"><small>${donor?'已提取':'植发进度'}</small><b id="quantity"></b></div><div class="stat"><small>COMBO</small><b id="combo"></b></div></div><div class="bar"><div id="timebar" class="fill"></div></div><div class="arena" id="arena"><div id="drawing">${portrait({id:'play'})}</div>${donor?'<div class="mirror">'+portrait({id:'mirror'})+'</div>':''}<div class="event hide" id="event"></div></div><div class="legend"><i style="background:#fbe4bc;border:1px solid #b09b70"></i>普通 +1 <i style="background:#80e4aa"></i>移动精准点 +2 <i style="background:#ffcf45"></i>金色 +3 · 可按住拖动瞄准，松手操作</div><div class="quote clinic-talk" id="quote" role="status"><strong id="speaker"></strong><span id="speech"></span></div><div class="actions" style="margin-top:12px"><button class="primary" onclick="nextPhase()">${donor?'结束提取，开始植发 →':'完成手术，查看成果 →'}</button><button class="small" onclick="leave()">返回首页</button></div></section><aside class="side"><section class="card"><h3>${donor?'提取目标':'植发工具'}</h3><div id="tools"></div></section><section class="card"><h3>${donor?'供发区状态':'区域进度'}</h3><div id="regions"></div><p class="note" id="detail"></p></section></aside></div>`;bindCast();}
 $('time').textContent=(G(1)/1000).toFixed(1)+'s';$('stock').textContent=G(2);$('quantity').textContent=donor?G(3):G(4)+'/'+G(15);$('combo').textContent='×'+G(5);$('timebar').style.width=100*G(1)/(donor?20000:60000)+'%';const event=G(13);
 if(event!==eventSeen){
   eventSeen=event;
@@ -120,8 +639,9 @@ if($('speech').textContent!==speech.line){
   $('speech').textContent=speech.line;
   $('quote').dataset.miss=speech.miss;
 }
-const mood=reaction&&performance.now()<reaction.until?reaction.mood:event===2?2:G(5)>=7?5:G(4)>0?3:2;$('event').classList.toggle('hide',!event);$('event').textContent=event===3?(donor?'发现稀有毛囊！':'护士帮忙：植发枪 +1 次！'):eventText[event];
-let key=[ph,G(3),G(4),G(7),G(8),event,G(14),G(5),G(18),mood].join(',');if($('drawing').dataset.key!==key){$('drawing').dataset.key=key;$('drawing').innerHTML=portrait({mood,progress:Array.from({length:5},(_,i)=>w.count(i)/w.cap(i)),interactive:true,donor,id:'play'});}
+
+const actor=actors.get('play');
+if(!donor)actor.progress=Array.from({length:5},(_,i)=>w.count(i)/w.cap(i));
 if(donor){$('tools').innerHTML=`<p class="muted">建议提取 ${G(15)} 单位。超过 ${G(15)+10} 单位会降低游戏中的供发区健康度。</p>`;$('regions').innerHTML=`<div class="bigscore" style="font-size:36px">${G(19)}%</div><div class="bar"><div class="fill" style="width:${G(19)}%"></div></div>`;}else{let tk=[G(9),G(10),G(11),G(12)].join(',');if($('tools').dataset.key!==tk){$('tools').dataset.key=tk;$('tools').innerHTML=[[0,'普通植发笔','每次 1 单位'],[1,'超级植发枪','最多 3 单位 · 剩 '+G(9)+' 次'],[2,'神奇生发药水','最多 5 单位 · 剩 '+G(10)+' 次'],[3,'头皮扫描仪','提示最缺区域 · 剩 '+G(11)+' 次']].map(([i,n,d])=>`<button class="tool ${G(12)===i?'active':''}" ${i>0&&G(8+i)===0?'disabled':''} onclick="useTool(${i})">${n}<small>${d}</small></button>`).join('');}$('regions').innerHTML=zoneNames.map((n,i)=>`<div class="zone"><span>${n}</span><div class="bar"><div class="fill" style="width:${100*w.count(i)/w.cap(i)}%"></div></div><b>${w.count(i)}/${w.cap(i)}</b></div>`).join('');}
 $('detail').textContent=`最高连击 ×${G(6)} · 奖励 ${G(16)} 分 · 准确率 ${w.metric(1)}%`;}
 function loop(t){if(screen!=='game')return;if(last)w.tick(Math.min(1000,Math.max(0,Math.round(t-last))));last=t;renderGame();if(screen==='game')frame=requestAnimationFrame(loop)}
@@ -142,7 +662,7 @@ function moveAim(e){
   aim.marker.style.top=(e.clientY-box.top)+'px';
 }
 app.addEventListener('pointerdown',e=>{
-  if(screen!=='game'||aim||e.button!==0||!e.target.closest('#drawing svg'))return;
+  if(screen!=='game'||aim||e.button!==0||!e.target.closest('#drawing canvas'))return;
   const arena=$('arena'),marker=document.createElement('span');
   marker.className='aim-mark';
   marker.textContent='+';
@@ -159,20 +679,29 @@ app.addEventListener('pointerup',e=>{
   const old=aim.phase;
   clearAim();
   if(screen!=='game'||old!==phase())return;
-  const svg=$('drawing').querySelector('svg'),matrix=svg.querySelector('g').getScreenCTM();
-  if(!matrix)return;
-  const point=svg.createSVGPoint();
-  point.x=e.clientX;
-  point.y=e.clientY;
-  const q=point.matrixTransform(matrix.inverse());
-  if(q.x<0||q.x>400||q.y<0||q.y>360)return;
+  const canvas=$('drawing').querySelector('canvas');
+  const rect=canvas.getBoundingClientRect();
+  const x=400*(e.clientX-rect.left)/rect.width;
+  const y=360*(e.clientY-rect.top)/rect.height;
+  if(x<0||x>400||y<0||y>360)return;
   let index=-1,dist=11;
-  const dots=old===1?back:front;
-  for(let j=0;j<dots.length;j++){
-    if(old===2&&j%18>=w.cap(Math.floor(j/18)))continue;
-    const d=Math.hypot(q.x-dots[j].x,q.y-dots[j].y);
-    if(d<dist){dist=d;index=j}
+  for(const dot of actors.get('play').dots){
+    const d=Math.hypot(x-dot.x,y-dot.y);
+    if(d<dist){dist=d;index=dot.i}
   }
+
+
+
+
+
+
+
+
+
+
+
+
+
   const precise=index===G(7),n=w.click(index);
   const arena=$('arena'),box=arena.getBoundingClientRect(),pop=document.createElement('span');
   pop.className='pop';
@@ -201,6 +730,6 @@ app.addEventListener('pointerup',e=>{
     setTimeout(()=>{if(screen==='game'&&phase()===2&&(G(4)===G(15)||G(2)===0))nextPhase()},850);
   }
 });
-function showResult(){clearAim();screen='result';cancelAnimationFrame(frame);let score=w.metric(5),m=w.emotion(),rank=score>=95?'SS':score>=85?'S':score>=75?'A':score>=60?'B':'C';if(!resultSaved){resultSaved=true;record.push({name,patient:patients[p].name,score,combo:G(6),bonus:G(16)});record=record.slice(-100);try{localStorage.setItem('hairwego_trial_v1',JSON.stringify(record))}catch(e){}}let progress=Array.from({length:5},(_,i)=>w.count(i)/w.cap(i));let achievement=G(4)===0?'一毛不拔':G(4)===G(15)&&w.metric(1)===100?'神之双手':(progress[0]+progress[3]>1.2&&progress[1]+progress[4]===0||progress[1]+progress[4]>1.2&&progress[0]+progress[3]===0)?'阴阳头大师':G(6)>=30?'毛囊机关枪':score===100?'毛囊之神':'';app.innerHTML=`<section class="card"><div class="eyebrow">SURGERY COMPLETE</div><h1>手术结束！</h1><div class="resultgrid"><div><div class="compare"><div class="portrait">${portrait({mood:2,id:'before'})}<b>BEFORE · 术前</b></div><div class="portrait">${portrait({mood:m,progress,id:'after'})}<b>AFTER · 术后</b></div></div><div class="quote" style="margin-top:12px">${['😡','😭','😕','😊','😆','🤩'][m]} ${moods[m]}：「${dialogue[p].end[m>=4?0:1]}」</div></div><div><div class="eyebrow">PATIENT SATISFACTION</div><div class="bigscore">${score}<span style="font-size:24px;letter-spacing:0"> /100</span></div><span class="rank">${rank} RANK</span>${['植发完成度 · 35%','操作准确度 · 20%','区域均匀度 · 15%','患者需求 · 20%','供发区状态 · 10%'].map((n,i)=>`<div class="metric"><span>${n}</span><span>${w.metric(i)}%</span></div><div class="bar"><div class="fill" style="width:${w.metric(i)}%"></div></div>`).join('')}<p class="muted">提取 ${G(3)} · 移植 ${G(4)} · 剩余 ${G(2)} · 最高连击 ×${G(6)}</p>${achievement?`<p class="pill">🏆 解锁：${achievement}</p>`:''}</div></div><div class="actions" style="margin-top:18px"><button class="primary" onclick="begin()">再挑战一次</button><button onclick="setup()">选择其他患者</button></div></section><section class="card"><h2>本机排行榜</h2>${board()}</section>`;}
+function showResult(){clearAim();screen='result';cancelAnimationFrame(frame);let score=w.metric(5),m=w.emotion(),rank=score>=95?'SS':score>=85?'S':score>=75?'A':score>=60?'B':'C';if(!resultSaved){resultSaved=true;record.push({name,patient:patients[p].name,score,combo:G(6),bonus:G(16)});record=record.slice(-100);try{localStorage.setItem('hairwego_trial_v1',JSON.stringify(record))}catch(e){}}let progress=Array.from({length:5},(_,i)=>w.count(i)/w.cap(i));let achievement=G(4)===0?'一毛不拔':G(4)===G(15)&&w.metric(1)===100?'神之双手':(progress[0]+progress[3]>1.2&&progress[1]+progress[4]===0||progress[1]+progress[4]>1.2&&progress[0]+progress[3]===0)?'阴阳头大师':G(6)>=30?'毛囊机关枪':score===100?'毛囊之神':'';app.innerHTML=`<section class="card"><div class="eyebrow">SURGERY COMPLETE</div><h1>手术结束！</h1><div class="resultgrid"><div><div class="compare"><div class="portrait">${portrait({mood:2,id:'before'})}<b>BEFORE · 术前</b></div><div class="portrait">${portrait({mood:m,progress,id:'after'})}<b>AFTER · 术后</b></div></div><div class="quote" style="margin-top:12px">${['😡','😭','😕','😊','😆','🤩'][m]} ${moods[m]}：「${dialogue[p].end[m>=4?0:1]}」</div></div><div><div class="eyebrow">PATIENT SATISFACTION</div><div class="bigscore">${score}<span style="font-size:24px;letter-spacing:0"> /100</span></div><span class="rank">${rank} RANK</span>${['植发完成度 · 35%','操作准确度 · 20%','区域均匀度 · 15%','患者需求 · 20%','供发区状态 · 10%'].map((n,i)=>`<div class="metric"><span>${n}</span><span>${w.metric(i)}%</span></div><div class="bar"><div class="fill" style="width:${w.metric(i)}%"></div></div>`).join('')}<p class="muted">提取 ${G(3)} · 移植 ${G(4)} · 剩余 ${G(2)} · 最高连击 ×${G(6)}</p>${achievement?`<p class="pill">🏆 解锁：${achievement}</p>`:''}</div></div><div class="actions" style="margin-top:18px"><button class="primary" onclick="begin()">再挑战一次</button><button onclick="setup()">选择其他患者</button></div></section><section class="card"><h2>本机排行榜</h2>${board()}</section>`;bindCast();}
 (()=>{try{const bytes=Uint8Array.from(atob(wasmBase64),x=>x.charCodeAt(0));w=new WebAssembly.Instance(new WebAssembly.Module(bytes),{}).exports;$('engine').textContent='● C++ / WASM 已启用';setup()}catch(e){$('engine').textContent='核心载入失败';app.innerHTML='<section class="card"><h2>无法启动 C++ 核心</h2><p>请使用支持 WebAssembly 的现代浏览器，或通过 GitHub Pages / 本地 HTTP 服务打开此文件。</p></section>';console.error(e)}})();
 </script></body></html>
